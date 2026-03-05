@@ -65,6 +65,18 @@ class ResUsers(models.Model):
         ]
         return super().SELF_WRITEABLE_FIELDS + base_user_locale_writeable_fields
 
+    def _get_lang_parameters_overrides(self):
+        """Locale parameters of the user, falling back to its company."""
+        self.ensure_one()
+        company = self.company_id
+        res = {}
+        for fname in ("date_format", "time_format", "decimal_point", "thousands_sep"):
+            if value := self[fname] or company[fname]:
+                res[fname] = value
+        if week_start := self.week_start or company.week_start:
+            res["week_start"] = int(week_start)  # NOTE: the web client needs an int
+        return res
+
     def preference_save(self):
         super().preference_save()
         # Do a "full" reload instead of just a context_reload to apply locale
