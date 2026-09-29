@@ -17,7 +17,7 @@ patch(ResUserGroupIdsField.prototype, {
         onWillStart(async () => {
             // If debug mode is enabled, there's no need to enable Technical Features.
             if (
-                odoo.debug ||
+                this.debugMode.isActive() ||
                 !(await user.hasGroup(
                     "base_technical_features.group_technical_features"
                 ))
@@ -26,9 +26,9 @@ patch(ResUserGroupIdsField.prototype, {
             }
             const {categories} = toRaw(this.props.record.data.view_group_hierarchy);
             const models = {main: {fields: this._fields}};
-            // Copied from ResUserGroupIdsField.setup() (Odoo 19.0) to include the
+            // Copied from ResUserGroupIdsField.setup() (Odoo 20.0) to include the
             // extra rights groups without debug mode. Keep in sync with core:
-            // https://github.com/odoo/odoo/blob/b7de5c9cc43057dcd2741871087ab5953cd134ee/addons/web/static/src/webclient/res_user_group_ids_field/res_user_group_ids_field.js#L97-L102
+            // https://github.com/odoo/odoo/blob/20.0/addons/web/static/src/webclient/res_user_group_ids_field/res_user_group_ids_field.js#L98-L108
             const arch = `
                 <t>
                     <group>
