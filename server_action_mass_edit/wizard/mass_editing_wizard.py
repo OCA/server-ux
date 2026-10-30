@@ -104,10 +104,19 @@ class MassEditingWizard(models.TransientModel):
             dynamic_fields["selection__" + line.field_id.name] = fields.Selection(
                 [()], default="ignore"
             )
+        # `_field_triggers` is a lazy property. It computes the inverse of
+        # field dependencies. The dynamic fields added temporarily to `_fields`
+        # have `model_name` equal to None, which makes the computation of
+        # `_field_triggers` fail with `KeyError: None` if it has not been
+        # computed yet, for instance on a fresh worker. Force the computation
+        # before messing with `_fields`.
+        self.pool._field_triggers  # noqa: B018  # pylint: disable=pointless-statement
         self._fields.update(dynamic_fields)
-        res = super().onchange(values, field_name, field_onchange)
-        for field in dynamic_fields:
-            self._fields.pop(field)
+        try:
+            res = super().onchange(values, field_name, field_onchange)
+        finally:
+            for field in dynamic_fields:
+                self._fields.pop(field, None)
         return res
 
     @api.model
