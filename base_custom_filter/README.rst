@@ -56,14 +56,12 @@ Configuration
 
       - Search Field (``name``)
       - Filter Domain (``filter_domain``)
-      - User Groups (``groups``)
 
    Filter:
 
       - Domain (``domain``) - OR -
       - Date Field (``date_field``) - creates a date filter with period
         options
-      - User Groups (``groups``)
 
       **Note:** For filter type, you must specify either Domain or Date
       Field, but not both. Date filters automatically provide period
@@ -73,7 +71,6 @@ Configuration
    Group By:
 
       - Group By Field (field to be assigned to ``group_by`` context)
-      - User Groups (``groups``)
 
    See `the official
    documentation <https://www.odoo.com/documentation/16.0/developer/reference/backend/views.html#search>`__
@@ -90,12 +87,23 @@ Configuration
    - Separator Position: Place separator before, after, or none (filter
      type only)
 
+To restrict custom filters to specific users or groups, install
+``filter_multi_user`` and set *Available for Users* and *Available for
+Groups* on the filter.
+
 Usage
 =====
 
 1. Go to the model's menu entry for which you have defined the filter.
 2. On the filters and group by dropdowns, you will see the configured
    filters.
+
+Known issues / Roadmap
+======================
+
+When upgrading from a version where this module had its own *User
+Groups* field, install ``filter_multi_user`` before upgrading, so that
+custom filters restricted by group keep their restriction.
 
 Bug Tracker
 ===========
@@ -149,13 +157,13 @@ promote its widespread use.
 .. |maintainer-AshishHirapara| image:: https://github.com/AshishHirapara.png?size=40px
     :target: https://github.com/AshishHirapara
     :alt: AshishHirapara
-.. |maintainer-ForgeFlow| image:: https://github.com/ForgeFlow.png?size=40px
-    :target: https://github.com/ForgeFlow
-    :alt: ForgeFlow
+.. |maintainer-AungKoKoLin1997| image:: https://github.com/AungKoKoLin1997.png?size=40px
+    :target: https://github.com/AungKoKoLin1997
+    :alt: AungKoKoLin1997
 
 Current `maintainers <https://odoo-community.org/page/maintainer-role>`__:
 
-|maintainer-AshishHirapara| |maintainer-ForgeFlow| 
+|maintainer-AshishHirapara| |maintainer-AungKoKoLin1997| 
 
 This module is part of the `OCA/server-ux <https://github.com/OCA/server-ux/tree/19.0/base_custom_filter>`_ project on GitHub.
 
