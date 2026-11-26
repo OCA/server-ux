@@ -6,3 +6,5 @@
 - David Ramia \<<@ramiadavid>\>
 - Son Ho \<<sonhd@trobz.com>\>
 - Bert Van Groenendael \<<bert.vangroenendael@dynapps.eu>\>
+- [Tecnativa](https://www.tecnativa.com):
+  - Carlos Lopez
