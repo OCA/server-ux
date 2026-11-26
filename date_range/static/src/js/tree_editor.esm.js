@@ -8,6 +8,7 @@ import {DateRangePlugin} from "./date_range_plugin.esm";
 import {Select} from "@web/core/tree_editor/tree_editor_components";
 import {TreeEditor} from "@web/core/tree_editor/tree_editor";
 import {patch} from "@web/core/utils/patch";
+import {restoreDateRangeOperators} from "./condition_tree.esm";
 import {useScope} from "@odoo/owl";
 
 function toDateTime(date, type, end) {
@@ -39,6 +40,11 @@ patch(TreeEditor.prototype, {
         // Provided by the DomainSelector; absent when the TreeEditor is used alone
         this.dateRangePlugin = useScope().pluginManager.getPlugin(DateRangePlugin);
     },
+    async onPropsUpdated() {
+        const previousTree = this.tree;
+        await super.onPropsUpdated(...arguments);
+        restoreDateRangeOperators(this.tree, previousTree);
+    },
     getValueEditorInfo(node) {
         const fieldDef = this.getFieldDef(node.path);
         const info = super.getValueEditorInfo.apply(this, arguments);
@@ -51,11 +57,10 @@ patch(TreeEditor.prototype, {
         }
         if (this.dateRangePlugin) {
             let dateRanges = this.dateRangePlugin.dateRanges;
-            if (this.update_operator && this.update_operator.split("daterange_")[1]) {
+            const typeId = Number(String(node.operator).split("daterange_")[1]);
+            if (typeId) {
                 dateRanges = this.dateRangePlugin.dateRanges.filter(
-                    (range) =>
-                        range.type_id[0] ===
-                        Number(this.update_operator.split("daterange_")[1])
+                    (range) => range.type_id[0] === typeId
                 );
             }
             patch(info, {
@@ -123,7 +128,6 @@ patch(TreeEditor.prototype, {
 
     updateLeafOperator(node, operator) {
         super.updateLeafOperator.apply(this, arguments);
-        this.update_operator = operator;
         const fieldDef = this.getFieldDef(node.path);
         if (this.dateRangePlugin) {
             let dateRanges = this.dateRangePlugin.dateRanges.filter(
