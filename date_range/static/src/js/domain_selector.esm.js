@@ -1,10 +1,9 @@
-import {domainFromTreeDateRange, treeFromDomainDateRange} from "./condition_tree.esm";
-
-import {onWillStart, useChildSubEnv} from "@odoo/owl";
+import {createDateRangeOperators, domainFromTreeDateRange} from "./condition_tree.esm";
 import {Domain} from "@web/core/domain";
 import {DomainSelector} from "@web/core/domain_selector/domain_selector";
-import {useService} from "@web/core/utils/hooks";
 import {patch} from "@web/core/utils/patch";
+import {useChildSubEnv} from "@odoo/owl";
+import {useService} from "@web/core/utils/hooks";
 
 const ARCHIVED_DOMAIN = `[("active", "in", [True, False])]`;
 
@@ -15,32 +14,30 @@ patch(DomainSelector.prototype, {
         this.dateRanges = [];
         this.dateRangeTypes = [];
         useChildSubEnv({domain: this});
-        onWillStart(async () => {
+        // Loaded before the tree is built (see onPropsUpdated)
+        this.dateRangesLoaded = (async () => {
             this.dateRanges = await this.orm.call("date.range", "search_read", []);
             this.dateRangeTypes = await this.orm.call(
                 "date.range.type",
                 "search_read",
                 []
             );
-        });
+        })();
     },
 
     async onPropsUpdated(p) {
         // First call the parent method to handle the standard domain processing
         await super.onPropsUpdated.apply(this, arguments);
-
         // If we have a valid tree, apply our date range enhancements
         if (this.tree) {
-            let domain = null;
-            try {
-                domain = new Domain(p.domain);
-                this.tree = treeFromDomainDateRange(domain, {
-                    distributeNot: !p.isDebugMode,
-                });
-            } catch (error) {
-                // If there's an error with our custom processing, keep the original tree
-                console.warn("Date range domain processing failed:", error);
-            }
+            const [getFieldDef] = await Promise.all([
+                this.treeProcessor.makeGetFieldDef(p.resModel, this.tree),
+                this.dateRangesLoaded,
+            ]);
+            this.tree = createDateRangeOperators(this.tree, {
+                getFieldDef,
+                dateRanges: this.dateRanges,
+            });
         }
     },
     getOperatorEditorInfo(fieldDef) {
