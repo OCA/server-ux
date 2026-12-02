@@ -14,7 +14,7 @@
                     <widget
                         name="web_ribbon"
                         title="Archived"
-                        bg_color="bg-danger"
+                        bg_color="text-bg-danger"
                         invisible="active"
                     />
                     <field name="active" invisible="1" />

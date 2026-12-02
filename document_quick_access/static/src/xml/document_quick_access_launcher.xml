@@ -8,7 +8,7 @@
                 accesskey="q"
                 t-on-click="onClick"
             >
-                <i class="fa fa-qrcode" />
+                <i class="oi" data-icon="qr_code" />
             </button>
         </div>
     </t>

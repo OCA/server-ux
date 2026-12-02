@@ -3,9 +3,8 @@
 
 {
     "name": "Document Quick Access",
-    "summary": """
-        Document quick access""",
-    "version": "19.0.1.0.0",
+    "summary": "Document quick access",
+    "version": "20.0.1.0.0",
     "license": "AGPL-3",
     "author": "Creu Blanca,Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/server-ux",
@@ -13,7 +12,7 @@
     "depends": ["web", "barcode_action"],
     "external_dependencies": {"python": ["pyzbar", "pdf2image"]},
     "data": [
-        "security/ir.model.access.csv",
+        "security/ir.access.csv",
         "views/document_quick_access_rule.xml",
     ],
     "assets": {
