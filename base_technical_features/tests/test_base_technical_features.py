@@ -4,7 +4,8 @@
 from lxml import etree
 
 from odoo import Command
-from odoo.tests import TransactionCase
+from odoo.exceptions import AccessError
+from odoo.tests import TransactionCase, new_test_user
 
 
 class TestBaseTechnicalFeatures(TransactionCase):
@@ -120,3 +121,30 @@ class TestBaseTechnicalFeatures(TransactionCase):
         """
         self.env.user.technical_features = True
         self.assertTrue(self._is_invisible("partner_id"))
+
+    def test_user_can_enable_own_technical_features(self):
+        """A light internal user can toggle the preference by themselves"""
+        user = new_test_user(self.env, login="tf_light", groups="base.group_user")
+        fields = user.with_user(user).fields_get(["technical_features"])
+        self.assertFalse(fields["technical_features"].get("readonly"))
+        user.with_user(user).write({"technical_features": True})
+        self.assertTrue(user.technical_features)
+        user.with_user(user).write({"technical_features": False})
+        self.assertFalse(user.technical_features)
+        # Other fields remain protected
+        with self.assertRaises(AccessError):
+            user.with_user(user).write({"login": "tf_other"})
+
+    def test_group_is_light(self):
+        """Enabling the preference does not turn a light user into a regular one"""
+        self.assertIn(
+            self.group_technical_features_xmlid,
+            self.env["res.groups"]._get_light_group_xmlids(),
+        )
+        user = new_test_user(self.env, login="tf_light2", groups="base.group_user")
+        user.technical_features = True
+        self.assertNotIn(self.env.ref("base.group_user_regular"), user.group_ids)
+
+    def test_has_group_is_readonly(self):
+        """The override keeps the core read-only RPC optimization"""
+        self.assertTrue(self.env["res.users"].has_group._readonly)
