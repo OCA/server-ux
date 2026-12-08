@@ -1,8 +1,9 @@
 [project]
 name = "odoo-addons-oca-server-ux"
-version = "20.0.20261207.0"
+version = "20.0.20261208.0"
 dependencies = [
     "odoo-addon-base_cancel_confirm==20.0.*",
+    "odoo-addon-base_technical_features==20.0.*",
     "odoo-addon-date_range==20.0.*",
     "odoo-addon-developer_menu==20.0.*",
     "odoo-addon-filter_multi_user==20.0.*",
