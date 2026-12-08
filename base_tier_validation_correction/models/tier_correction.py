@@ -3,7 +3,8 @@
 import logging
 
 from odoo import api, fields, models
-from odoo.exceptions import ValidationError
+from odoo.exceptions import UserError, ValidationError
+from odoo.tools.safe_eval import safe_eval
 
 _logger = logging.getLogger(__name__)
 
@@ -38,7 +39,9 @@ class TierCorrection(models.Model):
         required=True,
     )
     search_name = fields.Char(
-        string="Name Search",
+        string="Filter",
+        help="Filter to find documents, e.g. by ID. "
+        "Useful for documents without a number, such as draft invoices.",
     )
     old_reviewer_ids = fields.Many2many(
         comodel_name="res.users",
@@ -104,15 +107,27 @@ class TierCorrection(models.Model):
                     self.env._("Revert Date should be after Correct Date")
                 )
 
+    def _get_search_domain(self):
+        self.ensure_one()
+        search_name = (self.search_name or "").strip()
+        if not search_name:
+            return []
+        if not search_name.startswith("["):
+            return [("display_name", "ilike", search_name)]
+        try:
+            domain = safe_eval(search_name)
+            self.env[self.model].search_count(domain)
+        except (SyntaxError, TypeError, ValueError, NameError) as e:
+            raise UserError(self.env._("Invalid filter: %(error)s", error=e)) from e
+        return domain
+
     def search_document(self):
         for rec in self:
             rec.item_ids.unlink()
             if rec.correction_type == "reviewer":
                 doc_domain = [("review_ids.status", "in", ["waiting", "pending"])]
                 review_domain = [("status", "in", ["waiting", "pending"])]
-                if rec.search_name:
-                    doc_ids = self.env[rec.model].name_search(rec.search_name)
-                    doc_domain += [("id", "in", list(dict(doc_ids).keys()))]
+                doc_domain += rec._get_search_domain()
                 if rec.old_reviewer_ids:
                     doc_domain += [
                         ("review_ids.reviewer_ids", "in", rec.old_reviewer_ids.ids)

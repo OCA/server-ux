@@ -109,7 +109,13 @@
                                 widget="many2many_tags"
                                 string="Reviewer(s)"
                             />
-                            <field name="search_name" readonly="state != 'draft'" />
+                            <field
+                                name="search_name"
+                                widget="domain"
+                                options="{'model': 'model'}"
+                                readonly="state != 'draft'"
+                                invisible="not model_id"
+                            />
                         </group>
                         <group name="set_value" string="Reassign to new value">
                             <p class="oe_grey" colspan="2">

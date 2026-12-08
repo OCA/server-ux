@@ -8,7 +8,8 @@ To create/edit Tier Review Correction
   - Document Model, i.e., Purchase order
 - Find documents with pending reviews by,
   - Reviewer(s)
-  - Name Search
+  - Filter, any condition on the document, i.e., ID. Useful for draft
+    documents that have no number yet.
 - Then set default value to change, in this case,
   - New Reviewer(s)
 - Click button "Prepare", if any document matched, it should list in
