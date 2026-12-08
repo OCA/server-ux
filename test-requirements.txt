@@ -1,0 +1,1 @@
+odoo-addon-barcode_action @ git+https://github.com/OCA/server-ux.git@refs/pull/1372/head#subdirectory=barcode_action
