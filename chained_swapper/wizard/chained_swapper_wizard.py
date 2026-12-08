@@ -16,9 +16,7 @@ class ChainedSwapperWizard(models.TransientModel):
     _name = "chained.swapper.wizard"
     _description = "Wizard chained swapper"
 
-    company_id = fields.Many2one(
-        "res.company", string="Company", default=lambda self: self.env.company
-    )
+    company_id = fields.Many2one("res.company", default=lambda self: self.env.company)
 
     @api.model
     def default_get(self, fields):
@@ -172,11 +170,15 @@ class ChainedSwapperWizard(models.TransientModel):
             )
             m.message_post(body=body)
 
-    def read(self, fields, load="_classic_read"):
+    def read(self, fields=None, load="_classic_read"):
         """Without this call, dynamic fields build by get_view()
         generate a crash and warning, i.e.: read() with unknown field 'myfield'
         """
-        real_fields = set(fields) & set(self._fields)
-        result = super().read(list(real_fields), load=load)
-        result[0].update({x: False for x in set(fields) - real_fields})
+        fields = fields or list(self.fields_get(attributes=()))
+        real_fields = [name for name in fields if name in self._fields]
+        # An empty list would make read() fetch every field, the dynamic one included
+        result = super().read(real_fields or ["id"], load=load)
+        dynamic_values = {name: False for name in fields if name not in self._fields}
+        for values in result:
+            values.update(dynamic_values)
         return result

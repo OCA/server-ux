@@ -103,3 +103,34 @@ class TestChainedSwapper(BaseCommon):
             self.chained_swapper.constraint_ids.write(
                 {"expression": "Something incorrect"}
             )
+
+    def test_wizard_view(self):
+        """The wizard form gets the swapped field added dynamically."""
+        action = self.chained_swapper.ref_ir_act_window_id
+        wizard = self.env["chained.swapper.wizard"].with_context(
+            active_model="res.partner",
+            active_ids=[self.partner_parent.id],
+            chained_swapper_id=self.chained_swapper.id,
+        )
+        views = wizard.get_views([(False, "form")], {"action_id": action.id})
+        arch = views["views"]["form"]["arch"]
+        self.assertIn('name="lang"', arch)
+        self.assertIn("lang", wizard.fields_get())
+        record = wizard.create({"lang": "es_ES"})
+        self.assertEqual(record.read(["lang"]), [{"id": record.id, "lang": False}])
+        self.assertFalse(record.read()[0]["lang"])
+
+    def test_wizard_view_many2many_field(self):
+        """A many2many field is shown without label in its own group."""
+        swapper = self.env["chained.swapper"].create(
+            {
+                "name": "Tags",
+                "model_id": self.env.ref("base.model_res_partner").id,
+                "field_id": self.env.ref("base.field_res_partner__category_id").id,
+            }
+        )
+        swapper.add_action()
+        view = self.env["chained.swapper.wizard"].get_view(
+            view_type="form", action_id=swapper.ref_ir_act_window_id.id
+        )
+        self.assertIn('nolabel="1"', view["arch"])
