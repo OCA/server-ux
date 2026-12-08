@@ -16,3 +16,5 @@
 - Stefan Rijnhart \<<stefan@opener.amsterdam>\>
 - Kevin Khao \<<kevinkhao@gmail.com>\>
 - Do Anh Duy \<<duyda@trobz.com>\>
+- [NuoBiT Solutions SL](https://www.nuobit.com):
+  - Deniz Gallo <dgallo@nuobit.com>

@@ -137,9 +137,19 @@ class TierReview(models.Model):
     def _get_reviewer_fields(self):
         return ["reviewer_id", "reviewer_group_id", "reviewer_group_id.users"]
 
+    def _is_closed_review(self):
+        self.ensure_one()
+        return self.status not in ("waiting", "pending")
+
     @api.depends(lambda self: self._get_reviewer_fields())
     def _compute_reviewer_ids(self):
         for rec in self:
+            # Closed reviews keep their reviewers, also the archived ones
+            if (
+                rec._is_closed_review()
+                and rec.with_context(active_test=False).reviewer_ids
+            ):
+                continue
             rec.reviewer_ids = rec._get_reviewers()
 
     @api.depends("reviewer_ids")
@@ -147,6 +157,8 @@ class TierReview(models.Model):
         """Show by group or by abbrev list of names"""
         num_show = 3  # Max number of users to display
         for rec in self:
+            if rec._is_closed_review() and rec.todo_by:
+                continue
             todo_by = False
             if rec.reviewer_group_id:
                 todo_by = self.env._("Group %s", rec.reviewer_group_id.name)
