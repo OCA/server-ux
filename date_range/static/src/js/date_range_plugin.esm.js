@@ -15,11 +15,15 @@ export class DateRangePlugin extends Plugin {
     dateRangeTypes = [];
 
     setup() {
-        onWillStart(async () => {
-            [this.dateRanges, this.dateRangeTypes] = await Promise.all([
-                this.orm.call("date.range", "search_read", []),
-                this.orm.call("date.range.type", "search_read", []),
-            ]);
+        // The DomainSelector awaits it before building its tree: its own
+        // willStart runs in parallel with the one of this plugin
+        this.loaded = Promise.all([
+            this.orm.call("date.range", "search_read", []),
+            this.orm.call("date.range.type", "search_read", []),
+        ]).then(([dateRanges, dateRangeTypes]) => {
+            this.dateRanges = dateRanges;
+            this.dateRangeTypes = dateRangeTypes;
         });
+        onWillStart(() => this.loaded);
     }
 }

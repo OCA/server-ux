@@ -1,5 +1,4 @@
-import {domainFromTreeDateRange, treeFromDomainDateRange} from "./condition_tree.esm";
-
+import {createDateRangeOperators, domainFromTreeDateRange} from "./condition_tree.esm";
 import {providePlugins, usePlugin} from "@odoo/owl";
 import {DateRangePlugin} from "./date_range_plugin.esm";
 import {Domain} from "@web/core/domain";
@@ -26,19 +25,16 @@ patch(DomainSelector.prototype, {
     async onPropsUpdated(p) {
         // First call the parent method to handle the standard domain processing
         await super.onPropsUpdated.apply(this, arguments);
-
         // If we have a valid tree, apply our date range enhancements
         if (this.tree) {
-            let domain = null;
-            try {
-                domain = new Domain(p.domain);
-                this.tree = treeFromDomainDateRange(domain, {
-                    distributeNot: !p.isDebugMode,
-                });
-            } catch (error) {
-                // If there's an error with our custom processing, keep the original tree
-                console.warn("Date range domain processing failed:", error);
-            }
+            const [getFieldDef] = await Promise.all([
+                this.treeProcessor.makeGetFieldDef(p.resModel, this.tree),
+                this.dateRangePlugin.loaded,
+            ]);
+            this.tree = createDateRangeOperators(this.tree, {
+                getFieldDef,
+                dateRanges: this.dateRanges,
+            });
         }
     },
     getOperatorEditorInfo(fieldDef) {

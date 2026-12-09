@@ -83,11 +83,19 @@ test("date range operators are offered on date fields", async () => {
     expect(getOperatorOptions()).toInclude("in Fiscal Year");
 });
 
-test("a date range domain is shown as a daterange condition", async () => {
+test("a date range domain is shown with the operator of its range type", async () => {
     await mountDomainSelector(
         `[("date", "<=", "2026-12-31"), ("date", ">=", "2026-01-01")]`
     );
-    expect(getCurrentOperator()).toBe("daterange");
+    expect(getCurrentOperator()).toBe("in Fiscal Year");
     expect(getValueOptions()).toEqual(["FY 2026"]);
     expect(getCurrentValue()).toBe("FY 2026");
+});
+
+test("a domain not matching any date range is kept as it is", async () => {
+    await mountDomainSelector(
+        `[("date", "<=", "2026-06-30"), ("date", ">=", "2026-01-01")]`
+    );
+    expect(getCurrentOperator(0)).toBe("lower or equal to");
+    expect(getCurrentOperator(1)).toBe("greater or equal to");
 });
