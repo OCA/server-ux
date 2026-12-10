@@ -1,6 +1,6 @@
 [project]
 name = "odoo-addons-oca-server-ux"
-version = "18.0.20260728.0"
+version = "18.0.20261210.0"
 dependencies = [
     "odoo-addon-announcement==18.0.*",
     "odoo-addon-barcode_action==18.0.*",
@@ -17,6 +17,7 @@ dependencies = [
     "odoo-addon-base_tier_validation==18.0.*",
     "odoo-addon-base_tier_validation_confirm_auth==18.0.*",
     "odoo-addon-base_tier_validation_correction==18.0.*",
+    "odoo-addon-base_tier_validation_delegation==18.0.*",
     "odoo-addon-base_tier_validation_formula==18.0.*",
     "odoo-addon-base_tier_validation_forward==18.0.*",
     "odoo-addon-base_tier_validation_server_action==18.0.*",
