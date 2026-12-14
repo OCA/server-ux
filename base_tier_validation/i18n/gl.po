@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-05-23 17:03+0000\n"
+"PO-Revision-Date: 2026-12-14 16:47+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "Language: gl\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: base_tier_validation
 #. odoo-javascript
@@ -25,18 +25,21 @@ msgstr "0 Pendentes"
 
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_validation_label
+#, fuzzy
 msgid "<i class=\"fa fa-info-circle\"/> This Record needs to be validated."
-msgstr ""
+msgstr "<i class=\"fa fa-info-circle\"/> Este rexistro necesita ser validado."
 
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_validation_label
+#, fuzzy
 msgid "<i class=\"fa fa-thumbs-down\"/> Operation has been <b>rejected</b>."
-msgstr ""
+msgstr "<i class=\"fa fa-thumbs-down\"/> A operación foi <b>rexeitada</b>."
 
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_validation_label
+#, fuzzy
 msgid "<i class=\"fa fa-thumbs-up\"/> Operation has been <b>validated</b>!"
-msgstr ""
+msgstr "<i class=\"fa fa-thumbs-up\"/> A operación foi <b>validada</b>!"
 
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_definition_view_form
@@ -45,15 +48,17 @@ msgstr "<span class=\"oe_edit_only\">Nome</span>"
 
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_definition_view_form
+#, fuzzy
 msgid "<span>Bypass, if previous tier was validated by same reviewer</span>"
 msgstr ""
+"<span>Omitir, se o nivel anterior foi validado polo mesmo revisor</span>"
 
 #. module: base_tier_validation
 #. odoo-python
 #: code:addons/base_tier_validation/models/tier_review.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "A review has been requested %s days ago."
-msgstr ""
+msgstr "Solicitouse unha revisión hai %s días."
 
 #. module: base_tier_validation
 #. odoo-python
@@ -283,8 +288,9 @@ msgstr "Nome mostrado"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_review__display_status
+#, fuzzy
 msgid "Display Status"
-msgstr ""
+msgstr "Mostrar estado"
 
 #. module: base_tier_validation
 #: model:ir.model.fields.selection,name:base_tier_validation.selection__tier_definition__definition_type__domain
@@ -340,8 +346,9 @@ msgstr "Comentou"
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_definition__id
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_review__id
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_validation_exception__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,help:base_tier_validation.field_tier_definition__notify_on_create
@@ -381,8 +388,9 @@ msgstr ""
 
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_validation__is_reevaluation_required
+#, fuzzy
 msgid "Is Reevaluation Required"
-msgstr ""
+msgstr "É necesaria a reavaliación"
 
 #. module: base_tier_validation
 #: model_terms:ir.actions.act_window,help:base_tier_validation.tier_validation_exception_action
@@ -404,8 +412,9 @@ msgstr "Última modificación en"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_review__last_reminder_date
+#, fuzzy
 msgid "Last Reminder Date"
-msgstr ""
+msgstr "Última data de recordatorio"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_comment_wizard__write_uid
@@ -433,8 +442,9 @@ msgstr "Modelo"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_validation_exception__model_name
+#, fuzzy
 msgid "Model Name"
-msgstr ""
+msgstr "Nome do modelo"
 
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_definition_view_form
@@ -499,10 +509,13 @@ msgstr "Notificar revisores cando se Reinicia"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,help:base_tier_validation.field_tier_definition__notify_reminder_delay
+#, fuzzy
 msgid ""
 "Number of days after which a message must be posted to remind about pending "
 "validation  (0 = no reminder)"
 msgstr ""
+"Número de días tras os cales se debe enviar unha mensaxe recordando a "
+"validación pendente (0 = sen recordatorio)"
 
 #. module: base_tier_validation
 #: model_terms:ir.actions.act_window,help:base_tier_validation.tier_validation_exception_action
@@ -551,8 +564,9 @@ msgstr "Pendente"
 
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_validation_buttons
+#, fuzzy
 msgid "Reevaluate Reviews"
-msgstr ""
+msgstr "Reavaliar revisións"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_definition__model_id
@@ -660,13 +674,15 @@ msgstr "Revisións"
 #. module: base_tier_validation
 #: model:ir.actions.server,name:base_tier_validation.ir_cron_auto_tier_validation_ir_actions_server
 #: model:ir.cron,cron_name:base_tier_validation.ir_cron_auto_tier_validation
+#, fuzzy
 msgid "Send Tier Review Reminder"
-msgstr ""
+msgstr "Enviar recordatorio de validación de nivel"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_definition__notify_reminder_delay
+#, fuzzy
 msgid "Send reminder message on pending reviews"
-msgstr ""
+msgstr "Enviar mensaxe recordando as revisións pendentes"
 
 #. module: base_tier_validation
 #. odoo-javascript
@@ -699,9 +715,9 @@ msgstr "A revisión foi reiniciada por %s."
 #. module: base_tier_validation
 #. odoo-python
 #: code:addons/base_tier_validation/models/tier_review.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "There are no res.users in the selected field"
-msgstr "Non hai res.usuarios no campo seleccionado"
+msgstr "Non hai res.users no campo seleccionado"
 
 #. module: base_tier_validation
 #. odoo-python
@@ -784,8 +800,9 @@ msgstr "Validación de nivel Notificación rexeitada"
 #. module: base_tier_validation
 #: model:mail.activity.type,name:base_tier_validation.mail_act_tier_validation_reminder
 #: model:mail.message.subtype,name:base_tier_validation.mt_tier_validation_reminder
+#, fuzzy
 msgid "Tier Validation Reminder"
-msgstr ""
+msgstr "Recordatorio de validación de nivel"
 
 #. module: base_tier_validation
 #: model:mail.message.subtype,name:base_tier_validation.mt_tier_validation_requested
@@ -826,8 +843,9 @@ msgstr "Usuario"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_validation_exception__valid_model_field_ids
+#, fuzzy
 msgid "Valid Model Field"
-msgstr ""
+msgstr "Campo de modelo válido"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_definition__valid_reviewer_field_ids
