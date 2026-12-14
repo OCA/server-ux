@@ -8,57 +8,68 @@ msgstr ""
 "Project-Id-Version: server-tools (9.0)\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2016-09-10 02:52+0000\n"
-"PO-Revision-Date: 2016-01-05 19:43+0000\n"
-"Last-Translator: <>\n"
+"PO-Revision-Date: 2026-12-14 18:46+0000\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: Galician (http://www.transifex.com/oca/OCA-server-tools-9-0/"
 "language/gl/)\n"
 "Language: gl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: base_technical_features
 #: model:ir.model,name:base_technical_features.model_base
+#, fuzzy
 msgid "Base"
-msgstr ""
+msgstr "Base"
 
 #. module: base_technical_features
 #: model:ir.model,name:base_technical_features.model_ir_ui_menu
+#, fuzzy
 msgid "Menu"
-msgstr ""
+msgstr "Menú"
 
 #. module: base_technical_features
 #: model:ir.model.fields,field_description:base_technical_features.field_res_users__show_technical_features
+#, fuzzy
 msgid "Show field Technical Features"
-msgstr ""
+msgstr "Mostrar o campo Características técnicas"
 
 #. module: base_technical_features
 #: model:ir.model.fields,field_description:base_technical_features.field_res_users__technical_features
+#, fuzzy
 msgid "Technical Features"
-msgstr ""
+msgstr "Características técnicas"
 
 #. module: base_technical_features
 #: model:res.groups,name:base_technical_features.group_technical_features
+#, fuzzy
 msgid "Technical Features (w/o debug mode)"
-msgstr ""
+msgstr "Características técnicas (sen modo de depuración)"
 
 #. module: base_technical_features
 #. odoo-python
 #: code:addons/base_technical_features/models/res_users.py:0
+#, fuzzy
 msgid "The user does not have access to technical features."
-msgstr ""
+msgstr "O usuario non ten acceso ás características técnicas."
 
 #. module: base_technical_features
 #: model:ir.model,name:base_technical_features.model_res_users
+#, fuzzy
 msgid "User"
-msgstr ""
+msgstr "Usuario"
 
 #. module: base_technical_features
 #: model:ir.model.fields,help:base_technical_features.field_res_users__show_technical_features
+#, fuzzy
 msgid ""
 "Whether to display the technical features field in the user preferences."
 msgstr ""
+"Mostrar ou non o campo de características técnicas nas preferencias de "
+"usuario."
 
 #~ msgid "ID"
 #~ msgstr "ID"
