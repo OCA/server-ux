@@ -6,131 +6,159 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 23:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: template_content_swapper
 #: model:ir.model.fields,field_description:template_content_swapper.field_template_content_mapping__active_lang_count
+#, fuzzy
 msgid "Active Lang Count"
-msgstr ""
+msgstr "Número de idiomas activos"
 
 #. module: template_content_swapper
 #: model:ir.model.fields,field_description:template_content_swapper.field_template_content_mapping__content_from
+#, fuzzy
 msgid "Content From"
-msgstr ""
+msgstr "Contido de orixe"
 
 #. module: template_content_swapper
 #: model:ir.model.fields,field_description:template_content_swapper.field_template_content_mapping__content_to
+#, fuzzy
 msgid "Content To"
-msgstr ""
+msgstr "Contido de destino"
 
 #. module: template_content_swapper
 #: model:ir.model.fields,field_description:template_content_swapper.field_template_content_mapping__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: template_content_swapper
 #: model:ir.model.fields,field_description:template_content_swapper.field_template_content_mapping__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: template_content_swapper
 #: model:ir.model.fields,field_description:template_content_swapper.field_template_content_mapping__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: template_content_swapper
 #: model_terms:ir.ui.view,arch_db:template_content_swapper.view_template_content_mapping_search
+#, fuzzy
 msgid "Frontend"
-msgstr ""
+msgstr "Frontend"
 
 #. module: template_content_swapper
 #: model_terms:ir.ui.view,arch_db:template_content_swapper.view_template_content_mapping_search
+#, fuzzy
 msgid "Group By"
-msgstr ""
+msgstr "Agrupar por"
 
 #. module: template_content_swapper
 #: model:ir.model.fields,field_description:template_content_swapper.field_template_content_mapping__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: template_content_swapper
 #: model:ir.model.fields,help:template_content_swapper.field_template_content_mapping__lang
+#, fuzzy
 msgid ""
 "If no language is selected, the mapping will be applied to all languages."
 msgstr ""
+"Se non se selecciona ningún idioma, a asignación aplicarase a todos os "
+"idiomas."
 
 #. module: template_content_swapper
 #: model:ir.model.fields,field_description:template_content_swapper.field_template_content_mapping__lang
 #: model_terms:ir.ui.view,arch_db:template_content_swapper.view_template_content_mapping_search
+#, fuzzy
 msgid "Language"
-msgstr ""
+msgstr "Idioma"
 
 #. module: template_content_swapper
 #: model:ir.model.fields,field_description:template_content_swapper.field_template_content_mapping____last_update
+#, fuzzy
 msgid "Last Modified on"
-msgstr ""
+msgstr "Última modificación o"
 
 #. module: template_content_swapper
 #: model:ir.model.fields,field_description:template_content_swapper.field_template_content_mapping__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: template_content_swapper
 #: model:ir.model.fields,field_description:template_content_swapper.field_template_content_mapping__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: template_content_swapper
 #: model:ir.model.fields,field_description:template_content_swapper.field_template_content_mapping__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: template_content_swapper
 #: model:ir.model,name:template_content_swapper.model_ir_qweb
+#, fuzzy
 msgid "Qweb"
-msgstr ""
+msgstr "Qweb"
 
 #. module: template_content_swapper
 #: model:ir.model.fields,field_description:template_content_swapper.field_template_content_mapping__report_id
 #: model_terms:ir.ui.view,arch_db:template_content_swapper.view_template_content_mapping_search
+#, fuzzy
 msgid "Report"
-msgstr ""
+msgstr "Informe"
 
 #. module: template_content_swapper
 #: model:ir.model.fields,help:template_content_swapper.field_template_content_mapping__template_id
+#, fuzzy
 msgid "Select the main template of the report / frontend page to be modified."
 msgstr ""
+"Seleccione o modelo principal do informe / páxina web que se vai modificar."
 
 #. module: template_content_swapper
 #: model:ir.model.fields,help:template_content_swapper.field_template_content_mapping__content_from
+#, fuzzy
 msgid "Set the content (string) to be replaced. e.g. 'Salesperson'."
-msgstr ""
+msgstr "Estableza o contido (cadea) que se vai substituír. Ex.: 'Salesperson'."
 
 #. module: template_content_swapper
 #: model:ir.model.fields,help:template_content_swapper.field_template_content_mapping__content_to
+#, fuzzy
 msgid "Set your new content (string). e.g. 'Sales Representative'."
-msgstr ""
+msgstr "Estableza o novo contido (cadea). Ex.: 'Sales Representative'."
 
 #. module: template_content_swapper
 #: model:ir.model.fields,field_description:template_content_swapper.field_template_content_mapping__template_id
 #: model_terms:ir.ui.view,arch_db:template_content_swapper.view_template_content_mapping_search
+#, fuzzy
 msgid "Template"
-msgstr ""
+msgstr "Modelo"
 
 #. module: template_content_swapper
 #: model:ir.model,name:template_content_swapper.model_template_content_mapping
+#, fuzzy
 msgid "Template Content Mapping"
-msgstr ""
+msgstr "Asignación de contido de modelo"
 
 #. module: template_content_swapper
 #: model:ir.actions.act_window,name:template_content_swapper.action_template_content_mapping
 #: model:ir.ui.menu,name:template_content_swapper.menu_template_content_mapping
 #: model_terms:ir.ui.view,arch_db:template_content_swapper.view_template_content_mapping_search
+#, fuzzy
 msgid "Template Content Mappings"
-msgstr ""
+msgstr "Asignacións de contido de modelo"
