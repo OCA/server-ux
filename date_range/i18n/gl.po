@@ -9,86 +9,102 @@ msgstr ""
 "Project-Id-Version: Odoo Server 11.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2017-08-01 02:44+0000\n"
-"PO-Revision-Date: 2017-08-01 02:44+0000\n"
-"Last-Translator: OCA Transbot <transbot@odoo-community.org>, 2016\n"
+"PO-Revision-Date: 2026-12-14 18:46+0000\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: Galician (https://www.transifex.com/oca/teams/23907/gl/)\n"
 "Language: gl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: date_range
 #. odoo-python
 #: code:addons/date_range/models/date_range.py:0
+#, fuzzy
 msgid "%(name)s is not a valid range (%(date_start)s > %(date_end)s)"
-msgstr ""
+msgstr "%(name)s non é un rango válido (%(date_start)s > %(date_end)s)"
 
 #. module: date_range
 #. odoo-python
 #: code:addons/date_range/models/date_range.py:0
+#, fuzzy
 msgid "%(thisname)s overlaps %(dtname)s"
-msgstr ""
+msgstr "%(thisname)ssobrepón a %(dtname)s"
 
 #. module: date_range
 #: model_terms:ir.ui.view,arch_db:date_range.date_range_generator_view_form
+#, fuzzy
 msgid ""
 ",\n"
 "                                or generate"
 msgstr ""
+",\n"
+"                                ou xerar"
 
 #. module: date_range
 #: model:ir.model.constraint,message:date_range.constraint_date_range_date_range_uniq
+#, fuzzy
 msgid "A date range must be unique per company !"
-msgstr ""
+msgstr "O rango de datas debe ser único por compañía!"
 
 #. module: date_range
 #: model:ir.model.constraint,message:date_range.constraint_date_range_type_date_range_type_uniq
+#, fuzzy
 msgid "A date range type must be unique per company !"
-msgstr ""
+msgstr "O tipo de rango de datas debe ser único por compañía!"
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range__active
 #: model:ir.model.fields,field_description:date_range.field_date_range_type__active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range_type__allow_overlap
+#, fuzzy
 msgid "Allow Overlap"
-msgstr ""
+msgstr "Permitir solapamento"
 
 #. module: date_range
 #: model_terms:ir.ui.view,arch_db:date_range.view_date_range_form_view
 #: model_terms:ir.ui.view,arch_db:date_range.view_date_range_search
 #: model_terms:ir.ui.view,arch_db:date_range.view_date_range_type_search
+#, fuzzy
 msgid "Archived"
-msgstr ""
+msgstr "Arquivado"
 
 #. module: date_range
 #: model:ir.actions.server,name:date_range.ir_cron_autocreate_ir_actions_server
+#, fuzzy
 msgid "Auto-generate date ranges"
-msgstr ""
+msgstr "Xeración automática de intervalos de datas"
 
 #. module: date_range
 #: model_terms:ir.ui.view,arch_db:date_range.view_date_range_type_form_view
+#, fuzzy
 msgid "Auto-generation settings"
-msgstr ""
+msgstr "Axustes de autoxeración"
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range_type__autogeneration_count
+#, fuzzy
 msgid "Autogeneration Count"
-msgstr ""
+msgstr "Contaxe de autoxeración"
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range_type__autogeneration_date_start
+#, fuzzy
 msgid "Autogeneration Start Date"
-msgstr ""
+msgstr "Data de inicio da autoxeración"
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range_type__autogeneration_unit
+#, fuzzy
 msgid "Autogeneration Unit"
-msgstr ""
+msgstr "Unidade de autoxeración"
 
 #. module: date_range
 #: model_terms:ir.ui.view,arch_db:date_range.date_range_generator_view_form
@@ -100,18 +116,21 @@ msgstr "Cancelar"
 #: model:ir.model.fields,field_description:date_range.field_date_range_generator__company_id
 #: model:ir.model.fields,field_description:date_range.field_date_range_type__company_id
 #: model_terms:ir.ui.view,arch_db:date_range.view_date_range_search
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: date_range
 #: model_terms:ir.ui.view,arch_db:date_range.view_date_range_type_form_view
+#, fuzzy
 msgid "Configuration"
-msgstr ""
+msgstr "Configuración"
 
 #. module: date_range
 #: model_terms:ir.ui.view,arch_db:date_range.view_date_range_type_form_view
+#, fuzzy
 msgid "Create"
-msgstr ""
+msgstr "Crear"
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range__create_uid
@@ -129,101 +148,121 @@ msgstr "Creado en"
 
 #. module: date_range
 #: model:ir.model,name:date_range.model_date_range
+#, fuzzy
 msgid "Date Range"
-msgstr ""
+msgstr "Intervalo de datas"
 
 #. module: date_range
 #: model:ir.model,name:date_range.model_date_range_generator
+#, fuzzy
 msgid "Date Range Generator"
-msgstr ""
+msgstr "Xerador de rangos de datas"
 
 #. module: date_range
 #: model:ir.model,name:date_range.model_date_range_type
 #: model_terms:ir.ui.view,arch_db:date_range.view_date_range_type_form_view
+#, fuzzy
 msgid "Date Range Type"
-msgstr ""
+msgstr "Tipo de intervalo de datas"
 
 #. module: date_range
 #: model:ir.actions.act_window,name:date_range.date_range_type_action
 #: model:ir.ui.menu,name:date_range.menu_date_range_type_action
+#, fuzzy
 msgid "Date Range Types"
-msgstr ""
+msgstr "Tipos de rango de datas"
 
 #. module: date_range
 #: model:ir.actions.act_window,name:date_range.date_range_action
 #: model:ir.ui.menu,name:date_range.menu_date_range_action
+#, fuzzy
 msgid "Date Ranges"
-msgstr ""
+msgstr "Rangos de datas"
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range_type__date_ranges_exist
+#, fuzzy
 msgid "Date Ranges Exist"
-msgstr ""
+msgstr "Existen intervalos de datas"
 
 #. module: date_range
 #: model:ir.ui.menu,name:date_range.menu_date_range
+#, fuzzy
 msgid "Date ranges"
-msgstr ""
+msgstr "Rangos de datas"
 
 #. module: date_range
 #: model_terms:ir.ui.view,arch_db:date_range.view_date_range_type_form_view
+#, fuzzy
 msgid "Defaults for generating date ranges"
-msgstr ""
+msgstr "Valores predeterminados para xerar intervalos de datas"
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range__display_name
 #: model:ir.model.fields,field_description:date_range.field_date_range_generator__display_name
 #: model:ir.model.fields,field_description:date_range.field_date_range_type__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range_generator__duration_count
 #: model:ir.model.fields,field_description:date_range.field_date_range_type__duration_count
+#, fuzzy
 msgid "Duration"
-msgstr ""
+msgstr "Duración"
 
 #. module: date_range
 #: model_terms:ir.ui.view,arch_db:date_range.view_date_range_search
+#, fuzzy
 msgid "End Date"
-msgstr ""
+msgstr "Data de finalización"
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range__date_end
 #: model:ir.model.fields,field_description:date_range.field_date_range_generator__date_end
+#, fuzzy
 msgid "End date"
-msgstr ""
+msgstr "Data límite"
 
 #. module: date_range
 #: model:ir.model.fields,help:date_range.field_date_range_generator__name_expr
 #: model:ir.model.fields,help:date_range.field_date_range_type__name_expr
+#, fuzzy
 msgid ""
 "Evaluated expression. E.g. \"'FY%s' % date_start.strftime('%Y%m%d')\"\n"
 "You can use the Date types 'date_end' and 'date_start', as well as the "
 "'index' variable."
 msgstr ""
+"Expresión avaliada. P. ex. \"'FY%s' % date_start.strftime('%Y%m%d')\"\n"
+"Pode utilizar os tipos de data 'date_end' e 'date_start', así como a "
+"variable 'index'."
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range_search_mixin__date_range_search_id
+#, fuzzy
 msgid "Filter by period (technical field)"
-msgstr ""
+msgstr "Filtrar por período (campo técnico)"
 
 #. module: date_range
 #: model_terms:ir.ui.view,arch_db:date_range.date_range_generator_view_form
+#, fuzzy
 msgid "Generate"
-msgstr ""
+msgstr "Xerar"
 
 #. module: date_range
 #: model:ir.actions.act_window,name:date_range.date_range_generator_action
 #: model:ir.ui.menu,name:date_range.menu_date_range_generator_action
 #: model_terms:ir.ui.view,arch_db:date_range.date_range_generator_view_form
+#, fuzzy
 msgid "Generate Date Ranges"
-msgstr ""
+msgstr "Xerar rangos de datas"
 
 #. module: date_range
 #: model_terms:ir.ui.view,arch_db:date_range.view_date_range_type_form_view
+#, fuzzy
 msgid "Generation"
-msgstr ""
+msgstr "Xeración"
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range__id
@@ -234,14 +273,17 @@ msgstr "ID"
 
 #. module: date_range
 #: model:ir.model.fields,help:date_range.field_date_range_type__allow_overlap
+#, fuzzy
 msgid "If set, date ranges of same type must not overlap."
 msgstr ""
+"Se se establece, os intervalos de datas do mesmo tipo non deben solaparse."
 
 #. module: date_range
 #. odoo-python
 #: code:addons/date_range/wizard/date_range_generator.py:0
+#, fuzzy
 msgid "Invalid name expression: %s"
-msgstr ""
+msgstr "Expresión de nome non válida: %s"
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range__write_uid
@@ -259,8 +301,9 @@ msgstr "Última actualización en"
 
 #. module: date_range
 #: model:ir.model,name:date_range.model_date_range_search_mixin
+#, fuzzy
 msgid "Mixin class to add a Many2one style period search field"
-msgstr ""
+msgstr "Clase mixta para engadir un campo de busca de períodos estilo Many2one"
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range__name
@@ -271,94 +314,113 @@ msgstr "Nome"
 #. module: date_range
 #. odoo-python
 #: code:addons/date_range/wizard/date_range_generator.py:0
+#, fuzzy
 msgid "No ranges to generate with these settings"
-msgstr ""
+msgstr "Non hai rangos para xerar con esta configuración"
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range_generator__count
+#, fuzzy
 msgid "Number of ranges to generate"
-msgstr ""
+msgstr "Número de rangos para xerar"
 
 #. module: date_range
 #: model:ir.model.fields,help:date_range.field_date_range_type__autogeneration_date_start
+#, fuzzy
 msgid "Only applies when there are no date ranges of this type yet"
-msgstr ""
+msgstr "Só se aplica cando aínda non existen rangos de datas deste tipo"
 
 #. module: date_range
 #: model_terms:ir.ui.view,arch_db:date_range.date_range_generator_view_form
+#, fuzzy
 msgid "Parameters"
-msgstr ""
+msgstr "Parámetros"
 
 #. module: date_range
 #. odoo-python
 #: code:addons/date_range/models/date_range_search_mixin.py:0
+#, fuzzy
 msgid "Period"
-msgstr ""
+msgstr "Período"
 
 #. module: date_range
 #. odoo-python
 #: code:addons/date_range/wizard/date_range_generator.py:0
+#, fuzzy
 msgid "Please enter an end date, or the number of ranges to generate."
 msgstr ""
+"Introduza unha data de finalización ou a cantidade de rangos para xerar."
 
 #. module: date_range
 #. odoo-python
 #: code:addons/date_range/wizard/date_range_generator.py:0
+#, fuzzy
 msgid "Please set a prefix or an expression to generate the range names."
-msgstr ""
+msgstr "Estableza un prefixo ou unha expresión para xerar os nomes dos rangos."
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range_generator__range_name_preview
 #: model:ir.model.fields,field_description:date_range.field_date_range_type__range_name_preview
+#, fuzzy
 msgid "Range Name Preview"
-msgstr ""
+msgstr "Vista previa do nome do rango"
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range_generator__name_expr
 #: model:ir.model.fields,field_description:date_range.field_date_range_type__name_expr
+#, fuzzy
 msgid "Range name expression"
-msgstr ""
+msgstr "Expresión do nome do rango"
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range_generator__name_prefix
 #: model:ir.model.fields,field_description:date_range.field_date_range_type__name_prefix
+#, fuzzy
 msgid "Range name prefix"
-msgstr ""
+msgstr "Prefixo do nome do rango"
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range_type__date_range_ids
+#, fuzzy
 msgid "Ranges"
-msgstr ""
+msgstr "Rangos"
 
 #. module: date_range
 #: model_terms:ir.ui.view,arch_db:date_range.view_date_range_search
+#, fuzzy
 msgid "Start Date"
-msgstr ""
+msgstr "Data de inicio"
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range__date_start
 #: model:ir.model.fields,field_description:date_range.field_date_range_generator__date_start
+#, fuzzy
 msgid "Start date"
-msgstr ""
+msgstr "Data de inicio"
 
 #. module: date_range
 #. odoo-python
 #: code:addons/date_range/wizard/date_range_generator.py:0
+#, fuzzy
 msgid ""
 "The Company in the Date Range Generator and in Date Range Type must be the "
 "same."
 msgstr ""
+"A empresa no xerador de rangos de datas e no tipo de rango de datas debe ser "
+"a mesma."
 
 #. module: date_range
 #: model:ir.model.fields,help:date_range.field_date_range_type__active
+#, fuzzy
 msgid ""
 "The active field allows you to hide the date range type without removing it."
-msgstr ""
+msgstr "O campo activo permite agochar o tipo de rango de datas sen eliminalo."
 
 #. module: date_range
 #: model:ir.model.fields,help:date_range.field_date_range__active
+#, fuzzy
 msgid "The active field allows you to hide the date range without removing it."
-msgstr ""
+msgstr "O campo activo permite agochar o rango de datas sen eliminalo."
 
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range__type_id
@@ -369,65 +431,77 @@ msgstr "Tipo"
 #. module: date_range
 #: model:ir.model.fields,field_description:date_range.field_date_range_generator__unit_of_time
 #: model:ir.model.fields,field_description:date_range.field_date_range_type__unit_of_time
+#, fuzzy
 msgid "Unit Of Time"
-msgstr ""
+msgstr "Unidade de tempo"
 
 #. module: date_range
 #: model_terms:ir.ui.view,arch_db:date_range.date_range_generator_view_form
+#, fuzzy
 msgid "Until"
-msgstr ""
+msgstr "Ata"
 
 #. module: date_range
 #. odoo-python
 #: code:addons/date_range/models/date_range_type.py:0
+#, fuzzy
 msgid ""
 "You cannot change the company, as this Date Range Type is assigned to Date "
 "Range '%s'."
 msgstr ""
+"Non pode cambiar a empresa, xa que este tipo de intervalo de datas está "
+"asignado ao intervalo de datas '%s'."
 
 #. module: date_range
 #: model:ir.model.fields.selection,name:date_range.selection__date_range_generator__unit_of_time__3
 #: model:ir.model.fields.selection,name:date_range.selection__date_range_type__autogeneration_unit__3
 #: model:ir.model.fields.selection,name:date_range.selection__date_range_type__unit_of_time__3
+#, fuzzy
 msgid "days"
-msgstr ""
+msgstr "días"
 
 #. module: date_range
 #: model_terms:ir.ui.view,arch_db:date_range.date_range_generator_view_form
+#, fuzzy
 msgid "entries."
-msgstr ""
+msgstr "Rexistros."
 
 #. module: date_range
 #: model_terms:ir.ui.view,arch_db:date_range.view_date_range_type_form_view
+#, fuzzy
 msgid "in advance"
-msgstr ""
+msgstr "por adiantado"
 
 #. module: date_range
 #: model:ir.model.fields.selection,name:date_range.selection__date_range_generator__unit_of_time__1
 #: model:ir.model.fields.selection,name:date_range.selection__date_range_type__autogeneration_unit__1
 #: model:ir.model.fields.selection,name:date_range.selection__date_range_type__unit_of_time__1
+#, fuzzy
 msgid "months"
-msgstr ""
+msgstr "meses"
 
 #. module: date_range
 #: model_terms:ir.ui.view,arch_db:date_range.date_range_generator_view_form
 #: model_terms:ir.ui.view,arch_db:date_range.view_date_range_type_form_view
+#, fuzzy
 msgid "or enter a complex expression below"
-msgstr ""
+msgstr "ou introduza unha expresión complexa a continuación"
 
 #. module: date_range
 #: model:ir.model.fields.selection,name:date_range.selection__date_range_generator__unit_of_time__2
 #: model:ir.model.fields.selection,name:date_range.selection__date_range_type__autogeneration_unit__2
 #: model:ir.model.fields.selection,name:date_range.selection__date_range_type__unit_of_time__2
+#, fuzzy
 msgid "weeks"
-msgstr ""
+msgstr "semanas"
 
 #. module: date_range
 #: model:ir.model.fields.selection,name:date_range.selection__date_range_generator__unit_of_time__0
 #: model:ir.model.fields.selection,name:date_range.selection__date_range_type__autogeneration_unit__0
 #: model:ir.model.fields.selection,name:date_range.selection__date_range_type__unit_of_time__0
+#, fuzzy
 msgid "years"
-msgstr ""
+msgstr "anos"
 
 #, fuzzy
 #~ msgid "Type Name"
