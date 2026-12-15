@@ -6,346 +6,430 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 22:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: chained_swapper
 #. odoo-python
 #: code:addons/chained_swapper/wizard/chained_swapper_wizard.py:0
+#, fuzzy
 msgid "<b>Chained swap done</b>:<br/>%(field)s: %(old)s ⇒ %(new)s"
-msgstr ""
+msgstr "<b>Cambio encadenado feito</b>:<br/>%(field)s: %(old)s ⇒ %(new)s"
 
 #. module: chained_swapper
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_view_form
+#, fuzzy
 msgid "<code>date</code>: The current date."
-msgstr ""
+msgstr "<code>date</code>: A data actual."
 
 #. module: chained_swapper
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_view_form
+#, fuzzy
 msgid "<code>datetime</code>: The current date and time."
-msgstr ""
+msgstr "<code>datetime</code>: A data e a hora actuais."
 
 #. module: chained_swapper
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_view_form
+#, fuzzy
 msgid "<code>env</code>: The Odoo environment."
-msgstr ""
+msgstr "<code>env</code>: O contorno de Odoo."
 
 #. module: chained_swapper
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper__ref_ir_act_window_id
+#, fuzzy
 msgid "Action"
-msgstr ""
+msgstr "Acción"
 
 #. module: chained_swapper
 #: model:ir.model.fields,help:chained_swapper.field_chained_swapper__ref_ir_act_window_id
+#, fuzzy
 msgid ""
 "Action to make this template available on records of the related document "
 "model."
 msgstr ""
+"Acción contextual para facer que este modelo estea dispoñible nos rexistros "
+"do modelo de documento relacionado."
 
 #. module: chained_swapper
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_view_form
+#, fuzzy
 msgid "Add Action"
-msgstr ""
+msgstr "Engadir acción"
 
 #. module: chained_swapper
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_view_form
+#, fuzzy
 msgid ""
 "Add a new contextual action of related documents to open a composition "
 "wizard"
 msgstr ""
+"Engade unha acción contextual para os documentos relacionados para abrir un "
+"asistente de intercambio encadenado"
 
 #. module: chained_swapper
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_view_form
+#, fuzzy
 msgid "Adding Constraints for Restricting the Chained Swap"
-msgstr ""
+msgstr "Engadir restricións para restrinxir o cambio encadenado"
 
 #. module: chained_swapper
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_view_form
+#, fuzzy
 msgid "Advanced"
-msgstr ""
+msgstr "Avanzado"
 
 #. module: chained_swapper
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper__allowed_field_ids_domain
+#, fuzzy
 msgid "Allowed Field Ids Domain"
-msgstr ""
+msgstr "Dominio dos identificadores de campos permitidos"
 
 #. module: chained_swapper
 #: model:ir.model.fields,help:chained_swapper.field_chained_swapper_constraint__expression
+#, fuzzy
 msgid ""
 "Boolean python expression. You can use the keyword 'records' as the records "
 "selected to execute the contextual action. Ex.: "
 "bool(records.mapped('parent_id'))"
 msgstr ""
+"Expresión booleana de Python. Pode usar a palabra clave 'records' para facer "
+"referencia aos rexistros seleccionados ao executar a acción contextual. Ex.: "
+"bool(records.mapped('parent_id'))"
 
 #. module: chained_swapper
 #: model:ir.model,name:chained_swapper.model_chained_swapper
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_constraint__chained_swapper_id
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_sub_field__chained_swapper_id
+#, fuzzy
 msgid "Chained Swapper"
-msgstr ""
+msgstr "Intercambiador encadenado"
 
 #. module: chained_swapper
 #: model:ir.model,name:chained_swapper.model_chained_swapper_constraint
+#, fuzzy
 msgid "Chained Swapper Constraint"
-msgstr ""
+msgstr "Intercambiador encadenado - Restricións"
 
 #. module: chained_swapper
 #: model:ir.model,name:chained_swapper.model_chained_swapper_sub_field
+#, fuzzy
 msgid "Chained Swapper Sub-field"
-msgstr ""
+msgstr "Intercambiador encadenado - Subcampos"
 
 #. module: chained_swapper
 #. odoo-python
 #: code:addons/chained_swapper/models/chained_swapper.py:0
+#, fuzzy
 msgid "Chained swap"
-msgstr ""
+msgstr "Cambio encadenado"
 
 #. module: chained_swapper
 #: model:ir.actions.act_window,name:chained_swapper.partner_chained_swap_lang_action_demo
+#, fuzzy
 msgid "Chained swap: Language"
-msgstr ""
+msgstr "Cambio encadenado: Idioma"
 
 #. module: chained_swapper
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_wizard_view_form
+#, fuzzy
 msgid "Change"
-msgstr ""
+msgstr "Cambio"
 
 #. module: chained_swapper
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_wizard_view_form
+#, fuzzy
 msgid "Close"
-msgstr ""
+msgstr "Pechar"
 
 #. module: chained_swapper
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_wizard__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: chained_swapper
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_view_form
+#, fuzzy
 msgid "Constraint Name"
-msgstr ""
+msgstr "Nome da restrición"
 
 #. module: chained_swapper
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_constraint__expression
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_constraint_view_form
+#, fuzzy
 msgid "Constraint expression"
-msgstr ""
+msgstr "Expresión da restrición"
 
 #. module: chained_swapper
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper__constraint_ids
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_view_form
+#, fuzzy
 msgid "Constraints"
-msgstr ""
+msgstr "Restricións"
 
 #. module: chained_swapper
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper__create_uid
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_constraint__create_uid
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_sub_field__create_uid
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_wizard__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: chained_swapper
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper__create_date
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_constraint__create_date
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_sub_field__create_date
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_wizard__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: chained_swapper
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper__display_name
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_constraint__display_name
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_sub_field__display_name
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_wizard__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: chained_swapper
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_view_form
+#, fuzzy
 msgid ""
 "Each constraint should have a <strong>name</strong> for identifying it. This"
 " name is also used when displaying the error message in case the swap is not"
 " allowed."
 msgstr ""
+"Cada restrición debe ter un <strong>nome</strong> para identificarse. Este "
+"nome tamén se usa ao mostrar a mensaxe de erro no caso de que o intercambio "
+"non estea permitido."
 
 #. module: chained_swapper
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper__field_id
+#, fuzzy
 msgid "Field"
-msgstr ""
+msgstr "Campo"
 
 #. module: chained_swapper
 #: model:ir.actions.act_window,name:chained_swapper.chained_swapper_action
 #: model:ir.ui.menu,name:chained_swapper.chained_swapper_menu
 #: model:ir.ui.menu,name:chained_swapper.chained_swapper_submenu
+#, fuzzy
 msgid "Field Swaps"
-msgstr ""
+msgstr "Intercambios de campo"
 
 #. module: chained_swapper
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper__group_ids
+#, fuzzy
 msgid "Groups"
-msgstr ""
+msgstr "Grupos"
 
 #. module: chained_swapper
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper__id
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_constraint__id
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_sub_field__id
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_wizard__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: chained_swapper
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_view_form
+#, fuzzy
 msgid ""
 "In this case, the constraint restricts the swap if any of the related "
 "picking orders has been validated (state 'done')."
 msgstr ""
+"Neste caso, a restrición limita o intercambio se algunha das ordes de albará "
+"relacionadas foi validada (estado 'done')."
 
 #. module: chained_swapper
 #. odoo-python
 #: code:addons/chained_swapper/models/chained_swapper.py:0
+#, fuzzy
 msgid "Incorrect sub-field expression: %(sub_field_chain)s. %(error)s"
-msgstr ""
+msgstr "Expresión de subcampo incorrecta: %(sub_field_chain)s. %(error)s"
 
 #. module: chained_swapper
 #. odoo-python
 #: code:addons/chained_swapper/models/chained_swapper.py:0
+#, fuzzy
 msgid "Invalid constraint expression: %(expression)s. %(error)s."
-msgstr ""
+msgstr "Expresión de restrición non válida: %(expression)s. %(error)s."
 
 #. module: chained_swapper
 #. odoo-python
 #: code:addons/chained_swapper/models/chained_swapper.py:0
+#, fuzzy
 msgid "Invalid value for %(sub_field_chain)s. %(error)s"
-msgstr ""
+msgstr "Valor non válido para %(sub_field_chain)s. %(error)s"
 
 #. module: chained_swapper
 #: model:chained.swapper,name:chained_swapper.chained_swapper_demo
+#, fuzzy
 msgid "Language"
-msgstr ""
+msgstr "Idioma"
 
 #. module: chained_swapper
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper__write_uid
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_constraint__write_uid
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_sub_field__write_uid
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_wizard__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: chained_swapper
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper__write_date
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_constraint__write_date
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_sub_field__write_date
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_wizard__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: chained_swapper
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper__model_id
+#, fuzzy
 msgid "Model"
-msgstr ""
+msgstr "Modelo"
 
 #. module: chained_swapper
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_sub_field__model_name
+#, fuzzy
 msgid "Model Name"
-msgstr ""
+msgstr "Nome do modelo"
 
 #. module: chained_swapper
 #: model:ir.model.constraint,message:chained_swapper.constraint_chained_swapper_model_id_field_id_unique
+#, fuzzy
 msgid "Model and Field must be unique!"
-msgstr ""
+msgstr "A combinación Modelo-Campo debe ser única!"
 
 #. module: chained_swapper
 #: model:ir.model.fields,help:chained_swapper.field_chained_swapper__model_id
+#, fuzzy
 msgid ""
 "Model is used for Selecting Field. This is editable until Contextual Action "
 "is not created."
 msgstr ""
+"O modelo utilízase para seleccionar o campo. Este é editable mentres a "
+"acción contextual non estea creada."
 
 #. module: chained_swapper
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper__name
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_constraint__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: chained_swapper
 #. odoo-python
 #: code:addons/chained_swapper/wizard/chained_swapper_wizard.py:0
+#, fuzzy
 msgid "Not possible to swap the field due to the constraint"
-msgstr ""
+msgstr "Non é posible cambiar o campo debido á restrición"
 
 #. module: chained_swapper
 #: model:chained.swapper.constraint,name:chained_swapper.chained_swapper_constraint_demo
+#, fuzzy
 msgid "Only parent company"
-msgstr ""
+msgstr "Só empresas pai"
 
 #. module: chained_swapper
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_view_form
+#, fuzzy
 msgid "Other Variables You Can Use"
-msgstr ""
+msgstr "Outras variables que pode usar"
 
 #. module: chained_swapper
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_view_form
+#, fuzzy
 msgid "Remove Action"
-msgstr ""
+msgstr "Retirar acción"
 
 #. module: chained_swapper
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_view_form
+#, fuzzy
 msgid "Remove the contextual action to use this template on related documents"
 msgstr ""
+"Retire a acción contextual para utilizar este modelo en documentos "
+"relacionados"
 
 #. module: chained_swapper
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_view_form
+#, fuzzy
 msgid "Security"
-msgstr ""
+msgstr "Seguridade"
 
 #. module: chained_swapper
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper_sub_field__sub_field_chain
+#, fuzzy
 msgid "Sub Field Chain"
-msgstr ""
+msgstr "Cadea de subcampos"
 
 #. module: chained_swapper
 #: model:ir.model.fields,field_description:chained_swapper.field_chained_swapper__sub_field_ids
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_view_form
+#, fuzzy
 msgid "Sub-fields"
-msgstr ""
+msgstr "Subcampos"
 
 #. module: chained_swapper
 #. odoo-python
 #: code:addons/chained_swapper/models/chained_swapper.py:0
+#, fuzzy
 msgid "The sub-field '%s' is not compatible with the main field."
-msgstr ""
+msgstr "O subcampo '%s' non é compatible co campo principal."
 
 #. module: chained_swapper
 #: model:ir.model,name:chained_swapper.model_chained_swapper_wizard
+#, fuzzy
 msgid "Wizard chained swapper"
-msgstr ""
+msgstr "Asistente de intercambiador encadenado"
 
 #. module: chained_swapper
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_view_form
+#, fuzzy
 msgid ""
 "You can add possible constraints to restrict the chained swap. These constraints are Python expressions that must be evaluated as a boolean value.\n"
 "        If the evaluation returns <code>True</code>, a message will be thrown and no swap will be allowed."
 msgstr ""
+"Pode engadir restricións para restrinxir o intercambio encadeado. Estas "
+"restricións son expresións de Python que deben avaliarse como un valor "
+"booleano.\n"
+"        Se a avaliación devolve <code>True</code>, mostrarase unha mensaxe e "
+"non se permitirá ningún intercambio."
 
 #. module: chained_swapper
 #: model:ir.model.fields,help:chained_swapper.field_chained_swapper_sub_field__sub_field_chain
+#, fuzzy
 msgid ""
 "You can specify here a field of related fields as dotted names. Ex.: "
 "'child_ids.lang'."
 msgstr ""
+"Pode especificar aquí un campo de campos relacionados como unha cadea de "
+"nomes separada por puntos. Ex.: 'child_ids.lang'."
 
 #. module: chained_swapper
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_view_form
+#, fuzzy
 msgid ""
 "You can use the variable <code>records</code> in your expression. This will "
 "refer to the selected records for performing the swap. For example:"
 msgstr ""
+"Pode usar a variable <code>records</code> na súa expresión. Esta fará "
+"referencia aos rexistros seleccionados para realizar o intercambio. Por "
+"exemplo:"
 
 #. module: chained_swapper
 #: model_terms:ir.ui.view,arch_db:chained_swapper.chained_swapper_view_form
