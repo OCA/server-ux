@@ -6,28 +6,36 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 22:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: base_optional_quick_create
 #: model:ir.model.fields,field_description:base_optional_quick_create.field_ir_model__avoid_quick_create
+#, fuzzy
 msgid "Avoid Quick Create"
-msgstr ""
+msgstr "Evitar a creación rápida"
 
 #. module: base_optional_quick_create
 #. odoo-python
 #: code:addons/base_optional_quick_create/models/ir_model.py:0
+#, fuzzy
 msgid ""
 "Can't create %(model)s with name %(name)s quickly.\n"
 "Please contact your system administrator to disable this behaviour."
 msgstr ""
+"Non se poden crear %(model)s con nome %(name)s rapidamente.\n"
+"Póñase en contacto co administrador do sistema para desactivar este "
+"comportamento."
 
 #. module: base_optional_quick_create
 #: model:ir.model,name:base_optional_quick_create.model_ir_model
+#, fuzzy
 msgid "Models"
-msgstr ""
+msgstr "Modelos"
