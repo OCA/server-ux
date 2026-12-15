@@ -6,579 +6,708 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 22:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "<span class=\"oe_edit_only\">Name</span>"
-msgstr ""
+msgstr "<span class=\"oe_edit_only\">Nome</span>"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__message_needaction
+#, fuzzy
 msgid "Action Needed"
-msgstr ""
+msgstr "Acción necesaria"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__activity_ids
+#, fuzzy
 msgid "Activities"
-msgstr ""
+msgstr "Actividades"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__activity_exception_decoration
+#, fuzzy
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "Indicador de excepción de actividade"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__activity_state
+#, fuzzy
 msgid "Activity State"
-msgstr ""
+msgstr "Estado da actividade"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__activity_type_icon
+#, fuzzy
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "Icona do tipo de actividade"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "Actual Correct"
-msgstr ""
+msgstr "Actual Correcto"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__date_actual_correct
+#, fuzzy
 msgid "Actual Correction Date"
-msgstr ""
+msgstr "Data de corrección real"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "Actual Revert"
-msgstr ""
+msgstr "Reversión real"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__date_actual_revert
+#, fuzzy
 msgid "Actual Revert Date"
-msgstr ""
+msgstr "Data de reversión real"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__reference
+#, fuzzy
 msgid "Affected Documents"
-msgstr ""
+msgstr "Documentos afectados"
 
 #. module: base_tier_validation_correction
 #: model:ir.actions.act_window,name:base_tier_validation_correction.view_affected_tier_reviews_action
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__review_ids
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "Affected Tier Reviews"
-msgstr ""
+msgstr "Revisións de nivel afectadas"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "Are you sure to reassign new reviewer(s) for affected tier reviews?"
 msgstr ""
+"Seguro que quere reasignar os novos revisores ás revisións de nivel "
+"afectadas?"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "Are you sure to revert to old reviewer(s) for affected tier reviews?"
 msgstr ""
+"Seguro que quere reverter aos revisores antigos nas revisións de nivel "
+"afectadas?"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__message_attachment_count
+#, fuzzy
 msgid "Attachment Count"
-msgstr ""
+msgstr "Número de ficheiros adxuntos"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields.selection,name:base_tier_validation_correction.selection__tier_correction__state__cancel
+#, fuzzy
 msgid "Cancelled"
-msgstr ""
+msgstr "Cancelado"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_validation_label_forward
+#, fuzzy
 msgid "Change Reviewer"
-msgstr ""
+msgstr "Cambiar revisor"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_search
+#, fuzzy
 msgid "Change Reviewers"
-msgstr ""
+msgstr "Cambiar revisores"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.view_affected_tier_reviews_form
+#, fuzzy
 msgid "Close"
-msgstr ""
+msgstr "Pechar"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields.selection,name:base_tier_validation_correction.selection__tier_correction__state__done
+#, fuzzy
 msgid "Corrected"
-msgstr ""
+msgstr "Corrixido"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__correction_id
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_search
+#, fuzzy
 msgid "Correction"
-msgstr ""
+msgstr "Corrección"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "Correction Details"
-msgstr ""
+msgstr "Detalles da corrección"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__correction_type
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_search
+#, fuzzy
 msgid "Correction Type"
-msgstr ""
+msgstr "Tipo de corrección"
 
 #. module: base_tier_validation_correction
 #. odoo-python
 #: code:addons/base_tier_validation_correction/models/tier_correction.py:0
+#, fuzzy
 msgid "Correction is allowed on state = 'done' only"
-msgstr ""
+msgstr "A corrección só se permite no estado = 'done'"
 
 #. module: base_tier_validation_correction
 #. odoo-python
 #: code:addons/base_tier_validation_correction/models/tier_correction.py:0
+#, fuzzy
 msgid "Correction is allowed on state = 'prepare' only"
-msgstr ""
+msgstr "A corrección só se permite no estado = 'prepare'"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_affected_tier_reviews__create_uid
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__create_uid
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_affected_tier_reviews__create_date
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__create_date
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid ""
 "Default new reviewers to be assigned to the correction. This value can be overwritten in\n"
 "                                Correction Detail."
 msgstr ""
+"Novos revisores predeterminados que se asignarán á corrección. Este valor "
+"pódese sobrescribir no\n"
+"                                detalle da corrección."
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__name
+#, fuzzy
 msgid "Description"
-msgstr ""
+msgstr "Descrición"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_affected_tier_reviews__display_name
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__display_name
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields.selection,name:base_tier_validation_correction.selection__tier_correction__state__draft
+#, fuzzy
 msgid "Draft"
-msgstr ""
+msgstr "Borrador"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "Find documents with pending reviews by"
-msgstr ""
+msgstr "Atopar documentos con revisións pendentes por"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction__old_reviewer_ids
+#, fuzzy
 msgid "Find documents with tier reviews matching some reviewers"
 msgstr ""
+"Atopar documentos con revisións de nivel que coincidan con algúns revisores"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__message_follower_ids
+#, fuzzy
 msgid "Followers"
-msgstr ""
+msgstr "Seguidores"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__message_partner_ids
+#, fuzzy
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Seguidores (Contactos)"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction__activity_type_icon
+#, fuzzy
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "Icona de Font Awesome p. ex. fa-tasks"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_search
+#, fuzzy
 msgid "Group By"
-msgstr ""
+msgstr "Agrupar por"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__has_message
+#, fuzzy
 msgid "Has Message"
-msgstr ""
+msgstr "Ten unha mensaxe"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_affected_tier_reviews__id
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__id
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__activity_exception_icon
+#, fuzzy
 msgid "Icon"
-msgstr ""
+msgstr "Icona"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction__activity_exception_icon
+#, fuzzy
 msgid "Icon to indicate an exception activity."
-msgstr ""
+msgstr "Icona para indicar unha actividade de excepción."
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction__message_needaction
+#, fuzzy
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Se está marcada, hai novas mensaxes que requiren a súa atención."
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction__message_has_error
+#, fuzzy
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Se está marcada, algunhas mensaxes teñen erro de envío."
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__message_is_follower
+#, fuzzy
 msgid "Is Follower"
-msgstr ""
+msgstr "É seguidor"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__item_ids
+#, fuzzy
 msgid "Item"
-msgstr ""
+msgstr "Elemento"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_affected_tier_reviews__write_uid
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__write_uid
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_affected_tier_reviews__write_date
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__write_date
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "Make Correcton"
-msgstr ""
+msgstr "Realizar corrección"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__message_has_error
+#, fuzzy
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Erro de envío de mensaxe"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__message_ids
+#, fuzzy
 msgid "Messages"
-msgstr ""
+msgstr "Mensaxes"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__model
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_search
+#, fuzzy
 msgid "Model"
-msgstr ""
+msgstr "Modelo"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__my_activity_date_deadline
+#, fuzzy
 msgid "My Activity Deadline"
-msgstr ""
+msgstr "Data límite da miña actividade"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__search_name
+#, fuzzy
 msgid "Name Search"
-msgstr ""
+msgstr "Busca por nome"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__new_reviewer_ids
+#, fuzzy
 msgid "New Reviewers"
-msgstr ""
+msgstr "Novos revisores"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__activity_calendar_event_id
+#, fuzzy
 msgid "Next Activity Calendar Event"
-msgstr ""
+msgstr "Seguinte evento no calendario de actividades."
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__activity_date_deadline
+#, fuzzy
 msgid "Next Activity Deadline"
-msgstr ""
+msgstr "Data límite da seguinte actividade"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__activity_summary
+#, fuzzy
 msgid "Next Activity Summary"
-msgstr ""
+msgstr "Resumo da seguinte actividade"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__activity_type_id
+#, fuzzy
 msgid "Next Activity Type"
-msgstr ""
+msgstr "Tipo da seguinte actividade"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__message_needaction_counter
+#, fuzzy
 msgid "Number of Actions"
-msgstr ""
+msgstr "Número de accións"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__message_has_error_counter
+#, fuzzy
 msgid "Number of errors"
-msgstr ""
+msgstr "Número de erros"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction__message_needaction_counter
+#, fuzzy
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Número de mensaxes que requiren unha acción"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction__message_has_error_counter
+#, fuzzy
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Número de mensaxes con erro de envío"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__model_id
+#, fuzzy
 msgid "On Model"
-msgstr ""
+msgstr "No modelo"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__old_reviewer_ids
+#, fuzzy
 msgid "Original Reviewer(s)"
-msgstr ""
+msgstr "Revisores orixinais"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "Prepare"
-msgstr ""
+msgstr "Preparar"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields.selection,name:base_tier_validation_correction.selection__tier_correction__state__prepare
+#, fuzzy
 msgid "Preparing"
-msgstr ""
+msgstr "Preparando"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__new_reviewer_ids
 #: model:ir.model.fields.selection,name:base_tier_validation_correction.selection__tier_correction__correction_type__reviewer
+#, fuzzy
 msgid "Reassign Reviewer(s)"
-msgstr ""
+msgstr "Reasignar revisor(es)"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction__new_reviewer_ids
+#, fuzzy
 msgid "Reassign these reviewers to the tier reviews of the found document"
-msgstr ""
+msgstr "Reasignar estes revisores ás revisións de nivel do documento atopado"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "Reassign to new value"
-msgstr ""
+msgstr "Reasignar ao novo valor"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__reference
+#, fuzzy
 msgid "Reference"
-msgstr ""
+msgstr "Referencia"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__res_id
+#, fuzzy
 msgid "Res"
-msgstr ""
+msgstr "Resolución"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__res_model
+#, fuzzy
 msgid "Res Model"
-msgstr ""
+msgstr "Modelo do recurso"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__resource_ref
+#, fuzzy
 msgid "Resource"
-msgstr ""
+msgstr "Recurso"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__activity_user_id
+#, fuzzy
 msgid "Responsible User"
-msgstr ""
+msgstr "Usuario responsable"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "Revert Back"
-msgstr ""
+msgstr "Reverter"
 
 #. module: base_tier_validation_correction
 #. odoo-python
 #: code:addons/base_tier_validation_correction/models/tier_correction.py:0
+#, fuzzy
 msgid "Revert Date should be after Correct Date"
-msgstr ""
+msgstr "A data de reversión debe ser posterior á data de corrección"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields.selection,name:base_tier_validation_correction.selection__tier_correction__state__revert
+#, fuzzy
 msgid "Reverted"
-msgstr ""
+msgstr "Revertido"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_affected_tier_reviews__review_ids
+#, fuzzy
 msgid "Review"
-msgstr ""
+msgstr "Revisión"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_search
+#, fuzzy
 msgid "Reviewer"
-msgstr ""
+msgstr "Revisor"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "Reviewer(s)"
-msgstr ""
+msgstr "Revisor(es)"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "Scheduled Action"
-msgstr ""
+msgstr "Acción planificada"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "Scheduled Correct"
-msgstr ""
+msgstr "Corrección programada"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__date_schedule_correct
+#, fuzzy
 msgid "Scheduled Correction Date"
-msgstr ""
+msgstr "Data de corrección programada"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "Scheduled Revert"
-msgstr ""
+msgstr "Reversión programada"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__date_schedule_revert
+#, fuzzy
 msgid "Scheduled Revert Date"
-msgstr ""
+msgstr "Data de reversión programada"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "Scheduled date/time to auto correct and/or revert by"
-msgstr ""
+msgstr "Data e hora programadas para corrixir e/ou reverter automaticamente"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "Set to Draft"
-msgstr ""
+msgstr "Establecer como borrador"
 
 #. module: base_tier_validation_correction
 #: model:ir.model,name:base_tier_validation_correction.model_affected_tier_reviews
+#, fuzzy
 msgid "Show Affected Tier Reviews"
-msgstr ""
+msgstr "Amosar as revisións de nivel afectadas"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__state
+#, fuzzy
 msgid "Status"
-msgstr ""
+msgstr "Estado"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction__activity_state
+#, fuzzy
 msgid ""
 "Status based on activities\n"
 "Overdue: Due date is already passed\n"
 "Today: Activity date is today\n"
 "Planned: Future activities."
 msgstr ""
+"Estado baseado en actividades\n"
+"Vencida: a data límite xa pasou\n"
+"Hoxe: a data límite é hoxe\n"
+"Planificada: actividades futuras."
 
 #. module: base_tier_validation_correction
 #. odoo-python
 #: code:addons/base_tier_validation_correction/models/tier_correction.py:0
+#, fuzzy
 msgid ""
 "The Correction '%(name)s', corrrected reviewers on '%(reviews)s' to "
 "'%(reviewers)s'"
 msgstr ""
+"A corrección '%(name)s', corrixiu os revisores de '%(reviews)s' a '%"
+"(reviewers)s'"
 
 #. module: base_tier_validation_correction
 #. odoo-python
 #: code:addons/base_tier_validation_correction/models/tier_correction.py:0
+#, fuzzy
 msgid ""
 "The Correction '%(name)s', reverted reviewers on '%(reviews)s' back to "
 "'%(reviewers)s'"
 msgstr ""
+"A corrección '%(name)s', reverteu os revisores de '%(reviews)s' a '%"
+"(reviewers)s'"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction_item__new_reviewer_ids
+#, fuzzy
 msgid ""
 "These reviewers will overwrite the existing reviewer_ids in tier.review"
 msgstr ""
+"Estes revisores sobrescribirán os reviewer_ids existentes en tier.review"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid ""
 "This is optional search criteria to find matched document into Correction Details.\n"
 "                                Only document with pending reviews will be listed."
 msgstr ""
+"Estes son criterios de busca opcionais para atopar o documento coincidente "
+"nos detalles da corrección.\n"
+"                                Só se listarán os documentos con revisións "
+"pendentes."
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "Tier Correction"
-msgstr ""
+msgstr "Corrección de nivel"
 
 #. module: base_tier_validation_correction
 #: model:ir.model,name:base_tier_validation_correction.model_tier_correction_item
+#, fuzzy
 msgid "Tier Correction Detail"
-msgstr ""
+msgstr "Detalle da corrección de nivel"
 
 #. module: base_tier_validation_correction
 #: model:ir.actions.server,name:base_tier_validation_correction.tier_correction_scheduler_ir_actions_server
+#, fuzzy
 msgid "Tier Correction Scheduler"
-msgstr ""
+msgstr "Programador de corrección de niveis"
 
 #. module: base_tier_validation_correction
 #: model:ir.actions.act_window,name:base_tier_validation_correction.tier_correction_action
 #: model:ir.model,name:base_tier_validation_correction.model_tier_correction
 #: model:ir.ui.menu,name:base_tier_validation_correction.menu_tier_correction
 #: model:res.groups,name:base_tier_validation_correction.group_tier_correction
+#, fuzzy
 msgid "Tier Review Correction"
-msgstr ""
+msgstr "Corrección da revisión de nivel"
 
 #. module: base_tier_validation_correction
 #: model:ir.model,name:base_tier_validation_correction.model_tier_validation
+#, fuzzy
 msgid "Tier Validation (abstract)"
-msgstr ""
+msgstr "Validacións de nivel (abstracto)"
 
 #. module: base_tier_validation_correction
 #: model:mail.message.subtype,name:base_tier_validation_correction.mt_tier_validation_correction
+#, fuzzy
 msgid "Tier Validation Correction"
-msgstr ""
+msgstr "Corrección da validación de nivel"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction_item__review_ids
+#, fuzzy
 msgid "Tier reivews that will be affected by this correction."
-msgstr ""
+msgstr "Revisións de nivel ás que afectará esta corrección."
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction__activity_exception_decoration
+#, fuzzy
 msgid "Type of the exception activity on record."
-msgstr ""
+msgstr "Tipo de actividade de excepción no rexistro."
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__website_message_ids
+#, fuzzy
 msgid "Website Messages"
-msgstr ""
+msgstr "Mensaxes do sitio web"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction__website_message_ids
+#, fuzzy
 msgid "Website communication history"
-msgstr ""
+msgstr "Historial de comunicación do sitio web"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+#, fuzzy
 msgid "e.g. Correction for..."
-msgstr ""
+msgstr "p. ex. Corrección para..."
