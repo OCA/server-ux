@@ -767,7 +767,7 @@ class TierValidation(models.AbstractModel):
         vals_list = []
         for rec in self:
             if rec._check_state_from_condition() and rec.need_validation:
-                tier_definitions = td_obj.search(
+                tier_definitions = td_obj.with_context(active_test=True).search(
                     [
                         ("model", "=", self._name),
                         ("company_id", "in", [False] + rec._get_company().ids),
