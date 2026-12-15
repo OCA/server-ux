@@ -1,0 +1,62 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* base_tier_validation_confirm_auth
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: gl\n"
+
+#. module: base_tier_validation_confirm_auth
+#: model:ir.model,name:base_tier_validation_confirm_auth.model_comment_wizard
+msgid "Comment Wizard"
+msgstr ""
+
+#. module: base_tier_validation_confirm_auth
+#: model:ir.model.fields,help:base_tier_validation_confirm_auth.field_tier_definition__require_authentication
+#: model:ir.model.fields,help:base_tier_validation_confirm_auth.field_tier_review__require_authentication
+msgid ""
+"If enabled, the user will be asked to authenticate himself in order to "
+"validate or reject the tier."
+msgstr ""
+
+#. module: base_tier_validation_confirm_auth
+#: model:ir.model.fields,field_description:base_tier_validation_confirm_auth.field_tier_definition__require_authentication
+#: model:ir.model.fields,field_description:base_tier_validation_confirm_auth.field_tier_review__require_authentication
+#: model:ir.model.fields,field_description:base_tier_validation_confirm_auth.field_tier_validation__require_authentication
+msgid "Require Authentication"
+msgstr ""
+
+#. module: base_tier_validation_confirm_auth
+#. odoo-python
+#: code:addons/base_tier_validation_confirm_auth/models/res_users.py:0
+msgid "Security Control"
+msgstr ""
+
+#. module: base_tier_validation_confirm_auth
+#. odoo-python
+#: code:addons/base_tier_validation_confirm_auth/models/res_users.py:0
+msgid "This method can only be accessed over HTTP"
+msgstr ""
+
+#. module: base_tier_validation_confirm_auth
+#: model:ir.model,name:base_tier_validation_confirm_auth.model_tier_definition
+msgid "Tier Definition"
+msgstr ""
+
+#. module: base_tier_validation_confirm_auth
+#: model:ir.model,name:base_tier_validation_confirm_auth.model_tier_review
+msgid "Tier Review"
+msgstr ""
+
+#. module: base_tier_validation_confirm_auth
+#: model:ir.model,name:base_tier_validation_confirm_auth.model_tier_validation
+msgid "Tier Validation (abstract)"
+msgstr ""
