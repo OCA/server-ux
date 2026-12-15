@@ -6,44 +6,52 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 22:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: announcement
 #: model_terms:ir.ui.view,arch_db:announcement.announcement_management_view_form
+#, fuzzy
 msgid "<span class=\"o_stat_text\">Read(s)</span>"
-msgstr ""
+msgstr "<span class=\"o_stat_text\">Lido(s)</span>"
 
 #. module: announcement
 #: model:announcement.tag,name:announcement.announcement_tag_3
+#, fuzzy
 msgid "Accounting"
-msgstr ""
+msgstr "Contabilidade"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__active
 #: model_terms:ir.ui.view,arch_db:announcement.announcement_view_search
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__allowed_user_ids
+#, fuzzy
 msgid "Allowed User"
-msgstr ""
+msgstr "Usuario autorizado"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__allowed_users_count
+#, fuzzy
 msgid "Allowed Users Count"
-msgstr ""
+msgstr "Número de usuarios permitidos"
 
 #. module: announcement
 #: model_terms:ir.ui.view,arch_db:announcement.announcement_view_form
+#, fuzzy
 msgid "Announce at"
-msgstr ""
+msgstr "Anunciar en"
 
 #. module: announcement
 #. odoo-javascript
@@ -52,377 +60,446 @@ msgstr ""
 #: model:ir.model.fields,field_description:announcement.field_read_announcement_wizard__announcement_id
 #: model:ir.module.category,name:announcement.category_announcement
 #: model_terms:ir.ui.view,arch_db:announcement.announcement_view_form
+#, fuzzy
 msgid "Announcement"
-msgstr ""
+msgstr "Anuncio"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__announcement_log_ids
+#, fuzzy
 msgid "Announcement Log"
-msgstr ""
+msgstr "Rexistro do anuncio"
 
 #. module: announcement
 #: model:ir.actions.act_window,name:announcement.action_announcement_log
+#, fuzzy
 msgid "Announcement Logs"
-msgstr ""
+msgstr "Rexistros de anuncios"
 
 #. module: announcement
 #: model:res.groups,name:announcement.announcemenent_manager
+#, fuzzy
 msgid "Announcement Manager"
-msgstr ""
+msgstr "Responsable de anuncios"
 
 #. module: announcement
 #: model:ir.actions.act_window,name:announcement.announcement_tag_action
 #: model:ir.model,name:announcement.model_announcement_tag
 #: model:ir.ui.menu,name:announcement.menu_announcement_tag_management
+#, fuzzy
 msgid "Announcement Tags"
-msgstr ""
+msgstr "Etiquetas de anuncios"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__announcement_type
+#, fuzzy
 msgid "Announcement Type"
-msgstr ""
+msgstr "Tipo de anuncio"
 
 #. module: announcement
 #. odoo-javascript
 #: code:addons/announcement/static/src/js/announcement_menu/announcement_menu.xml:0
 #: model:ir.actions.act_window,name:announcement.announcement_action
 #: model:ir.ui.menu,name:announcement.menu_announcement_management
+#, fuzzy
 msgid "Announcements"
-msgstr ""
+msgstr "Anuncios"
 
 #. module: announcement
 #: model_terms:ir.ui.view,arch_db:announcement.announcement_view_form
 #: model_terms:ir.ui.view,arch_db:announcement.announcement_view_search
+#, fuzzy
 msgid "Archived"
-msgstr ""
+msgstr "Arquivado"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__attachment_ids
+#, fuzzy
 msgid "Attachments"
-msgstr ""
+msgstr "Anexos"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__color
 #: model:ir.model.fields,field_description:announcement.field_announcement_tag__color
+#, fuzzy
 msgid "Color"
-msgstr ""
+msgstr "Cor"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement_tag__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: announcement
 #: model:announcement.tag,name:announcement.announcement_tag_1
+#, fuzzy
 msgid "Company information"
-msgstr ""
+msgstr "Información da empresa"
 
 #. module: announcement
 #: model:ir.model.fields,help:announcement.field_announcement_tag__company_id
+#, fuzzy
 msgid "Company related to this tag"
-msgstr ""
+msgstr "Empresa relacionada con esta etiqueta"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__content
 #: model_terms:ir.ui.view,arch_db:announcement.announcement_view_form
+#, fuzzy
 msgid "Content"
-msgstr ""
+msgstr "Contido"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__create_uid
 #: model:ir.model.fields,field_description:announcement.field_announcement_log__create_uid
 #: model:ir.model.fields,field_description:announcement.field_announcement_tag__create_uid
 #: model:ir.model.fields,field_description:announcement.field_read_announcement_wizard__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__create_date
 #: model:ir.model.fields,field_description:announcement.field_announcement_log__create_date
 #: model:ir.model.fields,field_description:announcement.field_announcement_tag__create_date
 #: model:ir.model.fields,field_description:announcement.field_read_announcement_wizard__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__display_name
 #: model:ir.model.fields,field_description:announcement.field_announcement_log__display_name
 #: model:ir.model.fields,field_description:announcement.field_announcement_tag__display_name
 #: model:ir.model.fields,field_description:announcement.field_read_announcement_wizard__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: announcement
 #: model:announcement.tag,name:announcement.announcement_tag_2
+#, fuzzy
 msgid "Employees"
-msgstr ""
+msgstr "Empregados"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__is_general_announcement
+#, fuzzy
 msgid "General Announcement"
-msgstr ""
+msgstr "Anuncio xeral"
 
 #. module: announcement
 #: model_terms:ir.ui.view,arch_db:announcement.announcement_management_view_form
+#, fuzzy
 msgid "Groups"
-msgstr ""
+msgstr "Grupos"
 
 #. module: announcement
 #: model:ir.model,name:announcement.model_ir_http
+#, fuzzy
 msgid "HTTP Routing"
-msgstr ""
+msgstr "Enrutamento HTTP"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__id
 #: model:ir.model.fields,field_description:announcement.field_announcement_log__id
 #: model:ir.model.fields,field_description:announcement.field_announcement_tag__id
 #: model:ir.model.fields,field_description:announcement.field_read_announcement_wizard__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__in_date
+#, fuzzy
 msgid "In Date"
-msgstr ""
+msgstr "Data de inicio"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__write_uid
 #: model:ir.model.fields,field_description:announcement.field_announcement_log__write_uid
 #: model:ir.model.fields,field_description:announcement.field_announcement_tag__write_uid
 #: model:ir.model.fields,field_description:announcement.field_read_announcement_wizard__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__write_date
 #: model:ir.model.fields,field_description:announcement.field_announcement_log__write_date
 #: model:ir.model.fields,field_description:announcement.field_announcement_tag__write_date
 #: model:ir.model.fields,field_description:announcement.field_read_announcement_wizard__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: announcement
 #: model:ir.model,name:announcement.model_announcement_log
+#, fuzzy
 msgid "Log user reads"
-msgstr ""
+msgstr "Rexistrar lecturas de usuario"
 
 #. module: announcement
 #: model:announcement.tag,name:announcement.announcement_tag_5
+#, fuzzy
 msgid "Manufacturing"
-msgstr ""
+msgstr "Fabricación"
 
 #. module: announcement
 #. odoo-javascript
 #: code:addons/announcement/static/src/js/announcement_menu/announcement_menu.esm.js:0
+#, fuzzy
 msgid "Mark as read"
-msgstr ""
+msgstr "Marcar como lido"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement_tag__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: announcement
 #. odoo-javascript
 #: code:addons/announcement/static/src/js/announcement_menu/announcement_menu.xml:0
+#, fuzzy
 msgid "No announcements."
-msgstr ""
+msgstr "Non hai anuncios."
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__notification_date
+#, fuzzy
 msgid "Notification Date"
-msgstr ""
+msgstr "Data de notificación"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__notification_end_date
+#, fuzzy
 msgid "Notification End Date"
-msgstr ""
+msgstr "Data de fin da notificación"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__notification_expiry_date
+#, fuzzy
 msgid "Notification Expiry Date"
-msgstr ""
+msgstr "Data de caducidade da notificación"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__notification_start_date
+#, fuzzy
 msgid "Notification Start Date"
-msgstr ""
+msgstr "Data de inicio da notificación"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement_tag__parent_id
+#, fuzzy
 msgid "Parent Tag"
-msgstr ""
+msgstr "Etiqueta pai"
 
 #. module: announcement
 #: model:ir.model.fields.selection,name:announcement.selection__read_announcement_wizard__read_state__read
+#, fuzzy
 msgid "Read"
-msgstr ""
+msgstr "Ler"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_res_users__read_announcement_ids
+#, fuzzy
 msgid "Read Announcement"
-msgstr ""
+msgstr "Anuncio lido"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__read_announcement_count
+#, fuzzy
 msgid "Read Announcement Count"
-msgstr ""
+msgstr "Número de anuncios lidos"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_read_announcement_wizard__date
+#, fuzzy
 msgid "Read Date"
-msgstr ""
+msgstr "Data de lectura"
 
 #. module: announcement
 #. odoo-python
 #: code:addons/announcement/models/announcement.py:0
+#, fuzzy
 msgid "Read Logs"
-msgstr ""
+msgstr "Rexistros de lectura"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_read_announcement_wizard__read_state
+#, fuzzy
 msgid "Read State"
-msgstr ""
+msgstr "Estado de lectura"
 
 #. module: announcement
 #: model_terms:ir.ui.view,arch_db:announcement.announcement_management_view_tree
+#, fuzzy
 msgid "Reads"
-msgstr ""
+msgstr "Lecturas"
 
 #. module: announcement
 #: model:announcement.tag,name:announcement.announcement_tag_4
+#, fuzzy
 msgid "Sales"
-msgstr ""
+msgstr "Vendas"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__sequence
+#, fuzzy
 msgid "Sequence"
-msgstr ""
+msgstr "Secuencia"
 
 #. module: announcement
 #: model_terms:ir.ui.view,arch_db:announcement.announcement_view_form
+#, fuzzy
 msgid "Set here the content of the announcement."
-msgstr ""
+msgstr "Insira aquí o contido do anuncio."
 
 #. module: announcement
 #: model:ir.model,name:announcement.model_read_announcement_wizard
+#, fuzzy
 msgid "Show altogether users who read and users who didn't"
-msgstr ""
+msgstr "Mostra xuntos os usuarios que leron un anuncio e os que non"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__specific_user_ids
+#, fuzzy
 msgid "Specific User"
-msgstr ""
+msgstr "Usuario específico"
 
 #. module: announcement
 #: model:ir.model.fields.selection,name:announcement.selection__announcement__announcement_type__specific_users
+#, fuzzy
 msgid "Specific users"
-msgstr ""
+msgstr "Usuarios específicos"
 
 #. module: announcement
 #: model_terms:ir.ui.view,arch_db:announcement.announcement_view_search
+#, fuzzy
 msgid "Tag"
-msgstr ""
+msgstr "Etiqueta"
 
 #. module: announcement
 #: model:ir.model.constraint,message:announcement.constraint_announcement_tag_name_uniq
+#, fuzzy
 msgid "Tag name already exists!"
-msgstr ""
+msgstr "O nome da etiqueta xa existe!"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__tag_ids
+#, fuzzy
 msgid "Tags"
-msgstr ""
+msgstr "Etiquetas"
 
 #. module: announcement
 #: model_terms:ir.ui.view,arch_db:announcement.announcement_view_form
+#, fuzzy
 msgid "Tags..."
-msgstr ""
+msgstr "Etiquetas..."
 
 #. module: announcement
 #: model:ir.model.fields,help:announcement.field_announcement__notification_end_date
 #: model:ir.model.fields,help:announcement.field_announcement__notification_start_date
+#, fuzzy
 msgid "Technical field to display announcements in the calendar view"
-msgstr ""
+msgstr "Campo técnico para mostrar os anuncios na vista de calendario"
 
 #. module: announcement
 #: model:ir.model.fields,help:announcement.field_announcement__color
+#, fuzzy
 msgid "Technical field to display items by color in the calendar"
-msgstr ""
+msgstr "Campo técnico para mostrar elementos por cor no calendario"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__name
+#, fuzzy
 msgid "Title"
-msgstr ""
+msgstr "Título"
 
 #. module: announcement
 #: model_terms:ir.ui.view,arch_db:announcement.announcement_management_view_tree
+#, fuzzy
 msgid "Total users"
-msgstr ""
+msgstr "Total de usuarios"
 
 #. module: announcement
 #: model:ir.model.fields.selection,name:announcement.selection__read_announcement_wizard__read_state__unread
+#, fuzzy
 msgid "Unread"
-msgstr ""
+msgstr "Sen ler"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_res_users__unread_announcement_ids
+#, fuzzy
 msgid "Unread Announcement"
-msgstr ""
+msgstr "Anuncio sen ler"
 
 #. module: announcement
 #: model:ir.model,name:announcement.model_res_users
 #: model:ir.model.fields,field_description:announcement.field_read_announcement_wizard__user_id
+#, fuzzy
 msgid "User"
-msgstr ""
+msgstr "Usuario"
 
 #. module: announcement
 #: model:ir.model.fields,field_description:announcement.field_announcement__user_group_ids
+#, fuzzy
 msgid "User Group"
-msgstr ""
+msgstr "Grupo de usuarios"
 
 #. module: announcement
 #: model:ir.model,name:announcement.model_announcement
+#, fuzzy
 msgid "User announcements"
-msgstr ""
+msgstr "Anuncios do usuario"
 
 #. module: announcement
 #: model:ir.model.fields.selection,name:announcement.selection__announcement__announcement_type__user_group
+#, fuzzy
 msgid "User groups"
-msgstr ""
+msgstr "Grupos de usuarios"
 
 #. module: announcement
 #: model_terms:ir.ui.view,arch_db:announcement.announcement_management_view_form
+#, fuzzy
 msgid "Users"
-msgstr ""
+msgstr "Usuarios"
 
 #. module: announcement
 #: model:res.groups,comment:announcement.announcemenent_manager
+#, fuzzy
 msgid "Users allowed to manage and configure announcements."
-msgstr ""
+msgstr "Usuarios autorizados a administrar e configurar anuncios."
 
 #. module: announcement
 #: model_terms:ir.ui.view,arch_db:announcement.announcement_view_form
+#, fuzzy
 msgid "Valid up to"
-msgstr ""
+msgstr "Válido ata"
 
 #. module: announcement
 #: model:ir.model.fields,help:announcement.field_announcement__attachment_ids
+#, fuzzy
 msgid "You can attach the copy of your Letter"
-msgstr ""
+msgstr "Pode anexar a copia do seu correo"
 
 #. module: announcement
 #. odoo-python
 #: code:addons/announcement/models/announcement_tag.py:0
+#, fuzzy
 msgid "You cannot create recursive tags."
-msgstr ""
+msgstr "Non pode crear etiquetas recursivas."
 
 #. module: announcement
 #: model_terms:ir.ui.view,arch_db:announcement.announcement_view_form
+#, fuzzy
 msgid "e.g. Announcement description..."
-msgstr ""
+msgstr "p. ex. Descrición do anuncio..."
 
 #. module: announcement
 #: model_terms:ir.ui.view,arch_db:announcement.announcement_view_calendar
+#, fuzzy
 msgid "name"
-msgstr ""
+msgstr "nome"
