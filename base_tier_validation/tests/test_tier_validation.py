@@ -1202,6 +1202,28 @@ class TierTierValidation(CommonTierValidation):
             self.test_user_3_multi_company.partner_id, followers.mapped("partner_id")
         )
 
+    def test_32_request_validation_ignores_archived_definitions(self):
+        """Archived tier definitions must not create reviews, even when the
+        context disables active_test (as some search views do, e.g. the
+        partner filter of the invoice search view)."""
+        archived_definition = self.tier_def_obj.create(
+            {
+                "model_id": self.tester_model.id,
+                "review_type": "individual",
+                "reviewer_id": self.test_user_2.id,
+                "definition_domain": "[('test_field', '=', 1.0)]",
+                "name": "Archived definition",
+                "active": False,
+            }
+        )
+        reviews = (
+            self.test_record.with_user(self.test_user_2.id)
+            .with_context(active_test=False)
+            .request_validation()
+        )
+        self.assertEqual(reviews.definition_id, self.tier_definition)
+        self.assertNotIn(archived_definition, reviews.definition_id)
+
 
 @tagged("at_install")
 class TierTierValidationView(CommonTierValidation):
