@@ -1,5 +1,6 @@
 # Copyright 2018-19 ForgeFlow S.L. (https://www.forgeflow.com)
 # Copyright (c) 2022 brain-tec AG (https://braintec.com)
+# Copyright 2026 NuoBiT Solutions SL - Deniz Gallo <dgallo@nuobit.com>
 # License LGPL-3.0 or later (http://www.gnu.org/licenses/lgpl.html).
 
 from unittest import mock
@@ -1411,6 +1412,92 @@ class TierTierValidation(CommonTierValidation):
 
         # Review_ids should not be copied when duplicating a user
         self.assertFalse(new_user.review_ids.ids)
+
+    def test_35_duplicate_user_of_reviewer_group(self):
+        """The new user joins the open reviews of the group, not the closed ones."""
+        for sequence in (40, 50):
+            self.tier_def_obj.create(
+                {
+                    "model_id": self.tester_model.id,
+                    "review_type": "group",
+                    "reviewer_group_id": self.test_group.id,
+                    "definition_domain": "[('test_field', '=', 2.5)]",
+                    "approve_sequence": True,
+                    "sequence": sequence,
+                }
+            )
+        closed_record = self.test_model.create({"test_field": 2.5})
+        closed_record.with_user(self.test_user_2).request_validation()
+        closed_record.with_user(self.test_user_1).reject_tier()
+        rejected, cancelled = closed_record.review_ids
+        self.assertEqual((rejected.status, cancelled.status), ("rejected", "cancel"))
+        open_record = self.test_model.create({"test_field": 2.5})
+        open_record.with_user(self.test_user_2).request_validation()
+        pending, waiting = open_record.review_ids
+        self.assertEqual((pending.status, waiting.status), ("pending", "waiting"))
+        new_user = self.test_user_2.copy()
+        self.assertNotIn(new_user, rejected.reviewer_ids)
+        self.assertNotIn(new_user, cancelled.reviewer_ids)
+        self.assertIn(new_user, pending.reviewer_ids)
+        self.assertIn(new_user, waiting.reviewer_ids)
+
+    def test_36_closed_review_keeps_archived_reviewer(self):
+        """A closed review keeps its archived reviewer when the definition changes."""
+        self.test_record.with_user(self.test_user_2).request_validation()
+        self.test_record.with_user(self.test_user_1).validate_tier()
+        review = self.test_record.review_ids
+        self.assertEqual(review.todo_by, "John")
+        self.test_user_1.active = False
+        self.tier_definition.reviewer_id = self.test_user_2
+        self.env.flush_all()
+        self.assertEqual(review.todo_by, "John")
+        self.assertEqual(
+            review.with_context(active_test=False).reviewer_ids, self.test_user_1
+        )
+
+    def test_37_new_group_user_queries(self):
+        """Closed reviews add no queries when a user joins the reviewer group."""
+        definition = self.tier_def_obj.create(
+            {
+                "model_id": self.tester_model.id,
+                "review_type": "group",
+                "reviewer_group_id": self.test_group.id,
+                "definition_domain": "[('test_field', '=', 2.5)]",
+            }
+        )
+        review_vals = {
+            "model": self.test_model._name,
+            "res_id": self.test_record.id,
+            "definition_id": definition.id,
+            "status": "approved",
+        }
+
+        def add_user_queries():
+            self.env.flush_all()
+            self.env.invalidate_all()
+            before = self.env.cr.sql_log_count
+            self.test_group.users += self.test_user_3_multi_company
+            self.env.flush_all()
+            return self.env.cr.sql_log_count - before
+
+        self.env["tier.review"].create(review_vals)
+        few_reviews_queries = add_user_queries()
+        self.test_group.users -= self.test_user_3_multi_company
+        self.env["tier.review"].create([review_vals] * 20)
+        self.assertLessEqual(add_user_queries(), few_reviews_queries)
+
+    def test_38_review_created_closed(self):
+        """A review created already closed gets its reviewers."""
+        review = self.env["tier.review"].create(
+            {
+                "model": self.test_model._name,
+                "res_id": self.test_record.id,
+                "definition_id": self.tier_definition.id,
+                "status": "approved",
+            }
+        )
+        self.assertEqual(review.reviewer_ids, self.test_user_1)
+        self.assertEqual(review.todo_by, "John")
 
 
 @tagged("at_install")
