@@ -3,7 +3,7 @@
 from datetime import timedelta
 
 from odoo import fields
-from odoo.exceptions import ValidationError
+from odoo.exceptions import UserError, ValidationError
 
 from odoo.addons.base_tier_validation.tests.common import CommonTierValidation
 
@@ -140,3 +140,73 @@ class TierTierValidation(CommonTierValidation):
         self.assertTrue(doc_user1.can_review)
         doc_user1.invalidate_recordset()
         self.assertFalse(doc_user2.can_review)
+
+    def _prepare_ids(self, correction, search_name):
+        correction.action_draft()
+        correction.search_name = search_name
+        correction.action_prepare()
+        return sorted(correction.item_ids.mapped("res_id"))
+
+    def test_02_tier_correction_search_name(self):
+        """Documents are found by the Filter, i.e., ID, or by legacy plain name"""
+        self.test_record.request_validation()
+        other_record = self.test_record.copy({"name": "other"})
+        other_record.request_validation()
+        both = sorted([self.test_record.id, other_record.id])
+        correction = self.env["tier.correction"].create(
+            {
+                "name": "Correction by filter",
+                "model_id": self.tester_model.id,
+                "new_reviewer_ids": [self.test_user_2.id],
+                "old_reviewer_ids": [self.test_user_1.id],
+            }
+        )
+        correction.action_prepare()
+        self.assertEqual(sorted(correction.item_ids.mapped("res_id")), both)
+        self.assertEqual(self._prepare_ids(correction, ""), both)
+        self.assertEqual(self._prepare_ids(correction, "[]"), both)
+        domain = f"[('id', '=', {other_record.id})]"
+        self.assertEqual(self._prepare_ids(correction, domain), [other_record.id])
+        domain = f"[('id', 'in', {both})]"
+        self.assertEqual(self._prepare_ids(correction, domain), both)
+        domain = f"[('id', '=', {other_record.id}), ('name', '=', 'test')]"
+        self.assertEqual(self._prepare_ids(correction, domain), [])
+        self.assertEqual(self._prepare_ids(correction, "[('id', '=', 0)]"), [])
+        self.assertEqual(self._prepare_ids(correction, "other"), [other_record.id])
+        self.assertEqual(self._prepare_ids(correction, "no such doc"), [])
+
+    def test_03_tier_correction_search_name_invalid(self):
+        self.test_record.request_validation()
+        correction = self.env["tier.correction"].create(
+            {
+                "name": "Correction invalid filter",
+                "model_id": self.tester_model.id,
+                "new_reviewer_ids": [self.test_user_2.id],
+            }
+        )
+        for search_name in (
+            "[('no_such_field', '=', 1)]",
+            "[('id', '=",
+            "[('id', '=', unknown_name)]",
+            "[1, 2]",
+        ):
+            with self.assertRaises(UserError, msg=search_name):
+                self._prepare_ids(correction, search_name)
+
+    def test_04_tier_correction_from_document(self):
+        """Change Reviewer on a document finds only that document"""
+        self.test_record.request_validation()
+        other_record = self.test_record.copy({"name": "other"})
+        other_record.request_validation()
+        ctx = {"active_id": other_record.id, "active_model": other_record._name}
+        res = other_record.with_context(**ctx).view_tier_correction()
+        correction = self.env["tier.correction"].create(
+            {
+                "name": res["context"].get("default_name"),
+                "search_name": res["context"].get("default_search_name"),
+                "model_id": res["context"].get("default_model_id"),
+                "new_reviewer_ids": [self.test_user_2.id],
+            }
+        )
+        correction.action_prepare()
+        self.assertEqual(correction.item_ids.mapped("res_id"), [other_record.id])
