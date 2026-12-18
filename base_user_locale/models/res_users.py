@@ -8,16 +8,19 @@ class ResUsers(models.Model):
     _inherit = "res.users"
 
     date_format = fields.Char(
+        user_writeable=True,
         help="See Settings > Translations > Languages and then "
         "click on any language to see the Legends for "
         "supported Date and Time Formats and some examples",
     )
     time_format = fields.Char(
+        user_writeable=True,
         help="See Settings > Translations > Languages and then "
         "click on any language to see the Legends for "
         "supported Date and Time Formats and some examples",
     )
     week_start = fields.Selection(
+        user_writeable=True,
         selection=[
             ("1", "Monday"),
             ("2", "Tuesday"),
@@ -30,6 +33,7 @@ class ResUsers(models.Model):
     )
     decimal_point = fields.Char(
         string="Decimal Separator",
+        user_writeable=True,
         trim=False,
         help="See Settings > Translations > Languages and then "
         "click on any language to see the Legends for "
@@ -37,33 +41,12 @@ class ResUsers(models.Model):
     )
     thousands_sep = fields.Char(
         string="Thousands Separator",
+        user_writeable=True,
         trim=False,
         help="See Settings > Translations > Languages and then "
         "click on any language to see the Legends for "
         "supported Date and Time Formats and some examples",
     )
-
-    @property
-    def SELF_READABLE_FIELDS(self):
-        base_user_locale_readable_fields = [
-            "date_format",
-            "time_format",
-            "week_start",
-            "decimal_point",
-            "thousands_sep",
-        ]
-        return super().SELF_READABLE_FIELDS + base_user_locale_readable_fields
-
-    @property
-    def SELF_WRITEABLE_FIELDS(self):
-        base_user_locale_writeable_fields = [
-            "date_format",
-            "time_format",
-            "week_start",
-            "decimal_point",
-            "thousands_sep",
-        ]
-        return super().SELF_WRITEABLE_FIELDS + base_user_locale_writeable_fields
 
     def _get_lang_parameters_overrides(self):
         """Locale parameters of the user, falling back to its company."""
