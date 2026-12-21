@@ -83,10 +83,17 @@ msgid "Created on"
 msgstr "Criado em"
 
 #. module: server_action_mass_edit
+#: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_actions_server__display_name
 #: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_actions_server_mass_edit_line__display_name
+#: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_ui_view__display_name
 #: model:ir.model.fields,field_description:server_action_mass_edit.field_mass_editing_wizard__display_name
 msgid "Display Name"
 msgstr "Nome a Exibir"
+
+#. module: server_action_mass_edit
+#: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_actions_server_mass_edit_line__field_domain
+msgid "Domain"
+msgstr "Domínio"
 
 #. module: server_action_mass_edit
 #. odoo-python
@@ -100,12 +107,27 @@ msgid "Field"
 msgstr "Campo"
 
 #. module: server_action_mass_edit
+#. odoo-python
+#: code:addons/server_action_mass_edit/models/ir_actions_server_mass_edit_line.py:0
+msgid ""
+"Field '%(field)s': cannot set both a custom domain and 'Apply Domain' at the "
+"same time."
+msgstr ""
+
+#. module: server_action_mass_edit
 #: model_terms:ir.ui.view,arch_db:server_action_mass_edit.view_server_action_form
 msgid "Fields"
 msgstr ""
 
 #. module: server_action_mass_edit
+#: model:ir.model.fields,help:server_action_mass_edit.field_ir_actions_server_mass_edit_line__field_relation
+msgid "For relationship fields, the technical name of the target model"
+msgstr ""
+
+#. module: server_action_mass_edit
+#: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_actions_server__id
 #: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_actions_server_mass_edit_line__id
+#: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_ui_view__id
 #: model:ir.model.fields,field_description:server_action_mass_edit.field_mass_editing_wizard__id
 msgid "ID"
 msgstr "Id"
@@ -127,12 +149,6 @@ msgstr "Última Atualização por"
 #: model:ir.model.fields,field_description:server_action_mass_edit.field_mass_editing_wizard__write_date
 msgid "Last Updated on"
 msgstr "Última Atualização em"
-
-#. module: server_action_mass_edit
-#: model:ir.actions.server,name:server_action_mass_edit.mass_editing_partner_title
-#: model:ir.actions.server,name:server_action_mass_edit.mass_editing_user
-msgid "Mass Edit"
-msgstr ""
 
 #. module: server_action_mass_edit
 #: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_actions_server__mass_edit_line_ids
@@ -194,6 +210,18 @@ msgstr "Info da Descrição da Operação"
 #: model:ir.model.fields,field_description:server_action_mass_edit.field_mass_editing_wizard__operation_description_warning
 msgid "Operation Description Warning"
 msgstr "Aviso da Descrição da Operação"
+
+#. module: server_action_mass_edit
+#: model:ir.model.fields,help:server_action_mass_edit.field_ir_actions_server_mass_edit_line__field_domain
+msgid ""
+"Optional domain to filter the selectable values for this relational field in "
+"the mass edit wizard."
+msgstr ""
+
+#. module: server_action_mass_edit
+#: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_actions_server_mass_edit_line__field_relation
+msgid "Related Model"
+msgstr ""
 
 #. module: server_action_mass_edit
 #: model:ir.model.fields,field_description:server_action_mass_edit.field_mass_editing_wizard__remaining_item_qty
@@ -259,8 +287,8 @@ msgid ""
 "- 'Execute Code': a block of Python code that will be executed\n"
 "- 'Send Webhook Notification': send a POST request to an external system, "
 "also known as a Webhook\n"
-"- 'Execute Existing Actions': define an action that triggers several other "
-"server actions\n"
+"- 'Multi Actions': define an action that triggers several other server "
+"actions\n"
 msgstr ""
 
 #. module: server_action_mass_edit
@@ -306,9 +334,6 @@ msgstr ""
 
 #~ msgid "Apply domain"
 #~ msgstr "Aplicar domínio"
-
-#~ msgid "Domain"
-#~ msgstr "Domínio"
 
 #~ msgid "Line"
 #~ msgstr "Linha"

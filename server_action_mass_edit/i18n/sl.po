@@ -85,10 +85,17 @@ msgid "Created on"
 msgstr "Ustvarjeno"
 
 #. module: server_action_mass_edit
+#: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_actions_server__display_name
 #: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_actions_server_mass_edit_line__display_name
+#: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_ui_view__display_name
 #: model:ir.model.fields,field_description:server_action_mass_edit.field_mass_editing_wizard__display_name
 msgid "Display Name"
 msgstr "Prikazani naziv"
+
+#. module: server_action_mass_edit
+#: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_actions_server_mass_edit_line__field_domain
+msgid "Domain"
+msgstr ""
 
 #. module: server_action_mass_edit
 #. odoo-python
@@ -102,12 +109,27 @@ msgid "Field"
 msgstr "Polje"
 
 #. module: server_action_mass_edit
+#. odoo-python
+#: code:addons/server_action_mass_edit/models/ir_actions_server_mass_edit_line.py:0
+msgid ""
+"Field '%(field)s': cannot set both a custom domain and 'Apply Domain' at the "
+"same time."
+msgstr ""
+
+#. module: server_action_mass_edit
 #: model_terms:ir.ui.view,arch_db:server_action_mass_edit.view_server_action_form
 msgid "Fields"
 msgstr "Polja"
 
 #. module: server_action_mass_edit
+#: model:ir.model.fields,help:server_action_mass_edit.field_ir_actions_server_mass_edit_line__field_relation
+msgid "For relationship fields, the technical name of the target model"
+msgstr ""
+
+#. module: server_action_mass_edit
+#: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_actions_server__id
 #: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_actions_server_mass_edit_line__id
+#: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_ui_view__id
 #: model:ir.model.fields,field_description:server_action_mass_edit.field_mass_editing_wizard__id
 msgid "ID"
 msgstr "ID"
@@ -129,12 +151,6 @@ msgstr "Zadnji posodobil"
 #: model:ir.model.fields,field_description:server_action_mass_edit.field_mass_editing_wizard__write_date
 msgid "Last Updated on"
 msgstr "Zadnjič posodobljeno"
-
-#. module: server_action_mass_edit
-#: model:ir.actions.server,name:server_action_mass_edit.mass_editing_partner_title
-#: model:ir.actions.server,name:server_action_mass_edit.mass_editing_user
-msgid "Mass Edit"
-msgstr "Masovno urejanje"
 
 #. module: server_action_mass_edit
 #: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_actions_server__mass_edit_line_ids
@@ -196,6 +212,18 @@ msgstr "Opis informativne operacije"
 #: model:ir.model.fields,field_description:server_action_mass_edit.field_mass_editing_wizard__operation_description_warning
 msgid "Operation Description Warning"
 msgstr "Opis opozorilne operacije"
+
+#. module: server_action_mass_edit
+#: model:ir.model.fields,help:server_action_mass_edit.field_ir_actions_server_mass_edit_line__field_domain
+msgid ""
+"Optional domain to filter the selectable values for this relational field in "
+"the mass edit wizard."
+msgstr ""
+
+#. module: server_action_mass_edit
+#: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_actions_server_mass_edit_line__field_relation
+msgid "Related Model"
+msgstr ""
 
 #. module: server_action_mass_edit
 #: model:ir.model.fields,field_description:server_action_mass_edit.field_mass_editing_wizard__remaining_item_qty
@@ -261,23 +289,9 @@ msgid ""
 "- 'Execute Code': a block of Python code that will be executed\n"
 "- 'Send Webhook Notification': send a POST request to an external system, "
 "also known as a Webhook\n"
-"- 'Execute Existing Actions': define an action that triggers several other "
-"server actions\n"
+"- 'Multi Actions': define an action that triggers several other server "
+"actions\n"
 msgstr ""
-"Vrsta strežniške akcije. Na voljo so naslednje vrednosti:\n"
-"- 'Posodobi zapis' (Update a Record): posodobi vrednosti zapisa\n"
-"- 'Ustvari aktivnost' (Create Activity): ustvari aktivnost (Discuss)\n"
-"- 'Pošlji e-pošto' (Send Email): objavi sporočilo, opombo ali pošlji e-pošto "
-"(Discuss)\n"
-"- 'Pošlji SMS' (Send SMS): pošlji SMS-sporočilo in ga zabeleži v dokumentih "
-"(SMS)- 'Dodaj/odstrani sledilce' (Add/Remove Followers): dodaj ali odstrani "
-"sledilce zapisu (Discuss)\n"
-"- 'Ustvari zapis': ustvari nov zapis z novimi vrednostmi\n"
-"- 'Izvedi kodo': blok kode Python, ki bo izveden\n"
-"- 'Pošlji obvestilo Webhook': pošlji zahtevo POST zunanjemu sistemu, znanemu "
-"tudi kot Webhook\n"
-"- 'Izvedi obstoječe akcije': opredeli akcijo, ki sproži več drugih "
-"strežniških akcij\n"
 
 #. module: server_action_mass_edit
 #: model:ir.model,name:server_action_mass_edit.model_ir_ui_view
@@ -303,6 +317,38 @@ msgid ""
 msgstr ""
 "Izbrali ste %(origin_amount)d zapisov, ki jih ni mogoče obdelati.\n"
 "Obdelanih bo le %(amount)d zapisov."
+
+#~ msgid "Mass Edit"
+#~ msgstr "Masovno urejanje"
+
+#~ msgid ""
+#~ "Type of server action. The following values are available:\n"
+#~ "- 'Update a Record': update the values of a record\n"
+#~ "- 'Create Activity': create an activity (Discuss)\n"
+#~ "- 'Send Email': post a message, a note or send an email (Discuss)\n"
+#~ "- 'Send SMS': send SMS, log them on documents (SMS)- 'Add/Remove "
+#~ "Followers': add or remove followers to a record (Discuss)\n"
+#~ "- 'Create Record': create a new record with new values\n"
+#~ "- 'Execute Code': a block of Python code that will be executed\n"
+#~ "- 'Send Webhook Notification': send a POST request to an external system, "
+#~ "also known as a Webhook\n"
+#~ "- 'Execute Existing Actions': define an action that triggers several "
+#~ "other server actions\n"
+#~ msgstr ""
+#~ "Vrsta strežniške akcije. Na voljo so naslednje vrednosti:\n"
+#~ "- 'Posodobi zapis' (Update a Record): posodobi vrednosti zapisa\n"
+#~ "- 'Ustvari aktivnost' (Create Activity): ustvari aktivnost (Discuss)\n"
+#~ "- 'Pošlji e-pošto' (Send Email): objavi sporočilo, opombo ali pošlji e-"
+#~ "pošto (Discuss)\n"
+#~ "- 'Pošlji SMS' (Send SMS): pošlji SMS-sporočilo in ga zabeleži v "
+#~ "dokumentih (SMS)- 'Dodaj/odstrani sledilce' (Add/Remove Followers): dodaj "
+#~ "ali odstrani sledilce zapisu (Discuss)\n"
+#~ "- 'Ustvari zapis': ustvari nov zapis z novimi vrednostmi\n"
+#~ "- 'Izvedi kodo': blok kode Python, ki bo izveden\n"
+#~ "- 'Pošlji obvestilo Webhook': pošlji zahtevo POST zunanjemu sistemu, "
+#~ "znanemu tudi kot Webhook\n"
+#~ "- 'Izvedi obstoječe akcije': opredeli akcijo, ki sproži več drugih "
+#~ "strežniških akcij\n"
 
 #~ msgid "Last Modified on"
 #~ msgstr "Zadnjič spremenjeno"
