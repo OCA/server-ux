@@ -1,7 +1,8 @@
 # Copyright 2019 Brainbean Apps (https://brainbeanapps.com)
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl.html).
 
-from odoo import fields, models
+from odoo import api, fields, models
+from odoo.exceptions import ValidationError
 
 
 class ResUsers(models.Model):
@@ -43,6 +44,20 @@ class ResUsers(models.Model):
         "supported Date and Time Formats and some examples",
     )
 
+    @api.constrains("date_format", "time_format")
+    def _check_locale_format(self):
+        patterns = self.env["res.lang"]._disallowed_datetime_patterns
+        for rec in self:
+            formats = [fmt for fmt in (rec.date_format, rec.time_format) if fmt]
+            if any(pattern in fmt for fmt in formats for pattern in patterns):
+                raise ValidationError(
+                    self.env._(
+                        "Invalid date/time format directive specified. "
+                        "Please refer to the list of allowed directives, "
+                        "displayed when you edit a language."
+                    )
+                )
+
     @property
     def SELF_READABLE_FIELDS(self):
         base_user_locale_readable_fields = [
@@ -64,6 +79,18 @@ class ResUsers(models.Model):
             "thousands_sep",
         ]
         return super().SELF_WRITEABLE_FIELDS + base_user_locale_writeable_fields
+
+    def _get_lang_parameters_overrides(self):
+        """Locale parameters of the user, falling back to its company."""
+        self.ensure_one()
+        company = self.company_id
+        res = {}
+        for fname in ("date_format", "time_format", "decimal_point", "thousands_sep"):
+            if value := self[fname] or company[fname]:
+                res[fname] = value
+        if week_start := self.week_start or company.week_start:
+            res["week_start"] = int(week_start)  # NOTE: the web client needs an int
+        return res
 
     def preference_save(self):
         super().preference_save()

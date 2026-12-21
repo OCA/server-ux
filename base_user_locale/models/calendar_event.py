@@ -10,10 +10,8 @@ class CalendarEvent(models.Model):
     @api.model
     def _get_date_formats(self):
         format_date, format_time = super()._get_date_formats()
-        date_format = self.env.user.date_format or self.env.company.date_format
-        if date_format:
-            format_date = str(date_format)
-        time_format = self.env.user.time_format or self.env.company.time_format
-        if time_format:
-            format_time = str(time_format)
-        return (format_date, format_time)
+        overrides = self.env.user._get_lang_parameters_overrides()
+        return (
+            overrides.get("date_format", format_date),
+            overrides.get("time_format", format_time),
+        )

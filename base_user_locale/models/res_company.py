@@ -1,7 +1,8 @@
 # Copyright 2019 Brainbean Apps (https://brainbeanapps.com)
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl.html).
 
-from odoo import fields, models
+from odoo import api, fields, models
+from odoo.exceptions import ValidationError
 
 
 class ResCompany(models.Model):
@@ -42,3 +43,17 @@ class ResCompany(models.Model):
         "click on any language to see the Legends for "
         "supported Date and Time Formats and some examples",
     )
+
+    @api.constrains("date_format", "time_format")
+    def _check_locale_format(self):
+        patterns = self.env["res.lang"]._disallowed_datetime_patterns
+        for rec in self:
+            formats = [fmt for fmt in (rec.date_format, rec.time_format) if fmt]
+            if any(pattern in fmt for fmt in formats for pattern in patterns):
+                raise ValidationError(
+                    self.env._(
+                        "Invalid date/time format directive specified. "
+                        "Please refer to the list of allowed directives, "
+                        "displayed when you edit a language."
+                    )
+                )
