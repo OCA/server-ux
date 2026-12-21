@@ -4,7 +4,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 18.0\n"
+"Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -35,12 +35,12 @@ msgstr ""
 
 #. module: base_user_locale
 #: model_terms:ir.ui.view,arch_db:base_user_locale.res_config_settings_view_form
-msgid "Configure global override of decimal seperator for all users."
+msgid "Configure global override of decimal separator for all users."
 msgstr ""
 
 #. module: base_user_locale
 #: model_terms:ir.ui.view,arch_db:base_user_locale.res_config_settings_view_form
-msgid "Configure global override of thousand separator for all users."
+msgid "Configure global override of thousands separator for all users."
 msgstr ""
 
 #. module: base_user_locale
@@ -70,9 +70,41 @@ msgid "Decimal Separator"
 msgstr ""
 
 #. module: base_user_locale
+#: model:ir.model.fields,field_description:base_user_locale.field_calendar_event__display_name
+#: model:ir.model.fields,field_description:base_user_locale.field_ir_http__display_name
+#: model:ir.model.fields,field_description:base_user_locale.field_res_company__display_name
+#: model:ir.model.fields,field_description:base_user_locale.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:base_user_locale.field_res_users__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: base_user_locale
 #: model:ir.model.fields.selection,name:base_user_locale.selection__res_company__week_start__5
 #: model:ir.model.fields.selection,name:base_user_locale.selection__res_users__week_start__5
 msgid "Friday"
+msgstr ""
+
+#. module: base_user_locale
+#: model:ir.model,name:base_user_locale.model_ir_http
+msgid "HTTP Routing"
+msgstr ""
+
+#. module: base_user_locale
+#: model:ir.model.fields,field_description:base_user_locale.field_calendar_event__id
+#: model:ir.model.fields,field_description:base_user_locale.field_ir_http__id
+#: model:ir.model.fields,field_description:base_user_locale.field_res_company__id
+#: model:ir.model.fields,field_description:base_user_locale.field_res_config_settings__id
+#: model:ir.model.fields,field_description:base_user_locale.field_res_users__id
+msgid "ID"
+msgstr ""
+
+#. module: base_user_locale
+#. odoo-python
+#: code:addons/base_user_locale/models/res_company.py:0
+#: code:addons/base_user_locale/models/res_users.py:0
+msgid ""
+"Invalid date/time format directive specified. Please refer to the list of "
+"allowed directives, displayed when you edit a language."
 msgstr ""
 
 #. module: base_user_locale
