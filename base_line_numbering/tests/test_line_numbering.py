@@ -103,3 +103,78 @@ class TestLineNumbering(TransactionCase):
         self.assertEqual(order.line_ids.mapped("position_char"), ["10", "20"])
         self.assertEqual(line_a.position_char, "10")
         self.assertEqual(self._positions(order), [0, 0])
+
+    def test_line_renumber_needed_default(self):
+        """Automatic renumbering is enabled unless opted out."""
+        order = self._create_order("A")
+        self.assertTrue(order._line_renumber_needed())
+
+    def test_line_renumber_trigger_fields_default(self):
+        """The lines field is the default write() trigger."""
+        self.assertEqual(self.order_model._line_renumber_trigger_fields(), ["line_ids"])
+
+    def test_line_renumber_needed_opt_out(self):
+        """Overriding _line_renumber_needed skips only automatic renumbering."""
+        order_class = type(self.order_model)
+        with patch.object(order_class, "_line_renumber_needed", return_value=False):
+            order = self._create_order("A", "B")
+        self.assertEqual(self._positions(order), [0, 0])
+        order.renumber_lines_positions()
+        self.assertEqual(self._positions(order), [1, 2])
+
+    def test_create_skip_context(self):
+        """The skip context key also disables numbering on create."""
+        order = self.order_model.with_context(skip_line_auto_renumber=True).create(
+            {
+                "name": "Test",
+                "line_ids": [Command.create({"name": n}) for n in ("A", "B")],
+            }
+        )
+        self.assertEqual(self._positions(order), [0, 0])
+
+    def test_create_multi_records(self):
+        """Each record gets its lines numbered on a batch create."""
+        orders = self.order_model.create(
+            [
+                {
+                    "name": "One",
+                    "line_ids": [Command.create({"name": "A"})],
+                },
+                {
+                    "name": "Two",
+                    "line_ids": [
+                        Command.create({"name": "B"}),
+                        Command.create({"name": "C"}),
+                    ],
+                },
+            ]
+        )
+        self.assertEqual(orders[0].line_ids.mapped("position"), [1])
+        self.assertEqual(orders[1].line_ids.mapped("position"), [1, 2])
+
+    def test_custom_trigger_fields(self):
+        """A custom trigger field list renumbers on unrelated write keys."""
+        order_class = type(self.order_model)
+        order = self._create_order("A", "B")
+        order.line_ids[0].position = 99
+        with patch.object(
+            order_class, "_line_renumber_trigger_fields", return_value=["name"]
+        ):
+            order.write({"name": "Renamed"})
+        self.assertEqual(self._positions(order), [1, 2])
+
+    def test_custom_get_lines(self):
+        """Only lines returned by _line_renumber_get_lines are numbered."""
+        order = self._create_order("A", "B", "C")
+        order.line_ids.write({"position": 0})
+        line_a = order.line_ids[0]
+        order_class = type(self.order_model)
+        with patch.object(
+            order_class,
+            "_line_renumber_get_lines",
+            return_value=order.line_ids.filtered(lambda line: line == line_a),
+        ):
+            order.renumber_lines_positions()
+        self.assertEqual(line_a.position, 1)
+        self.assertEqual(order.line_ids[1].position, 0)
+        self.assertEqual(order.line_ids[2].position, 0)
