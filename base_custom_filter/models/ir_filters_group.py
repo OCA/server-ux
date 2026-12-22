@@ -55,6 +55,16 @@ class IrFiltersGroup(models.Model):
             except (etree.XPathSyntaxError, etree.XPathEvalError) as e:
                 raise ValidationError(self.env._("Invalid XPath:\n%s", e)) from e
 
+    @api.constrains("model_id")
+    def _check_model_id(self):
+        for rec in self:
+            if set(rec.filter_ids.mapped("model_id")) - {rec.model_id}:
+                raise ValidationError(
+                    self.env._(
+                        "You cannot change the model of a group that has filters."
+                    )
+                )
+
     def unlink(self):
         self.filter_ids.unlink()
         return super().unlink()

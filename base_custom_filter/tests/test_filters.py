@@ -292,3 +292,26 @@ class Test(TransactionCase):
         )
         favorite.write({"domain": "[]"})
         favorite.unlink()
+
+    def test_group_model_change_with_filters(self):
+        group = self.filters_group_obj.create(
+            {
+                "name": "Model Change Group",
+                "type": "filter",
+                "model_id": "ir.filters.group",
+                "filter_ids": [
+                    (
+                        0,
+                        0,
+                        {
+                            "name": "Model Change Filter",
+                            "model_id": "ir.filters.group",
+                            "type": "filter",
+                            "domain": '[["id","=",1]]',
+                        },
+                    )
+                ],
+            }
+        )
+        with self.assertRaises(ValidationError):
+            group.model_id = "res.partner"
