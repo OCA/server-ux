@@ -455,3 +455,23 @@ class TestMassEditing(common.TransactionCase):
                 self.env[action["res_model"]].with_context(
                     **literal_eval(action["context"]),
                 ).create(vals)
+
+    def test_onchange_dynamic_field_field_triggers(self):
+        # Flush to store the setUp writes
+        self.env.flush_all()
+        # Clear the lazy property so it has to be computed again.
+        # As if we were on a cold worker.
+        self.env.registry.__dict__.pop("_field_triggers", None)
+
+        wizard = self.MassEditingWizard.with_context(
+            server_action_id=self.mass_editing_partner_title.id,
+            active_ids=self.partner_title.ids,
+        )
+        wizard.onchange({}, [], {"message": ""})
+
+        # dynamic fields added during the onchange have no `model_name`
+        # and would break any later computation of the field trigger,
+        # verify they have been properly removed from the fields
+        self.assertFalse(
+            [name for name, field in wizard._fields.items() if not field.model_name]
+        )
