@@ -104,6 +104,7 @@
     <record id="action_ir_custom_filter" model="ir.actions.act_window">
         <field name="name">Custom Filters</field>
         <field name="res_model">ir.filters</field>
+        <field name="group_ids" eval="[Command.link(ref('base.group_system'))]" />
         <field name="domain">[('type', '!=', 'favorite')]</field>
         <field
             name="view_ids"

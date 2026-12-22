@@ -1,7 +1,7 @@
 from lxml import etree
 
-from odoo.exceptions import ValidationError
-from odoo.tests import Form, TransactionCase, tagged
+from odoo.exceptions import AccessError, ValidationError
+from odoo.tests import Form, TransactionCase, new_test_user, tagged
 
 
 @tagged("post_install", "-at_install")
@@ -269,3 +269,26 @@ class Test(TransactionCase):
         edit_view = self.env.ref("base.ir_filters_view_edit_form")
         self.assertEqual(self._get_form_type_field(edit_view.id).get("invisible"), "1")
         self.assertIsNone(self._get_form_type_field().get("invisible"))
+
+    def test_internal_user_cannot_manage_custom_filters(self):
+        # A rule on base.group_user would be OR-ed with core's and change nothing
+        user = new_test_user(
+            self.env, login="custom_filter_user", groups="base.group_user"
+        )
+        custom_filter = self.filters_obj.search(
+            [("name", "=", "Test No filters group")]
+        )
+        self.assertTrue(custom_filter.with_user(user).read(["name"]))
+        with self.assertRaises(AccessError):
+            custom_filter.with_user(user).write({"domain": "[]"})
+        with self.assertRaises(AccessError):
+            custom_filter.with_user(user).unlink()
+        favorite = self.filters_obj.with_user(user).create(
+            {
+                "name": "My Favorite",
+                "model_id": "ir.filters.group",
+                "user_ids": [(6, 0, user.ids)],
+            }
+        )
+        favorite.write({"domain": "[]"})
+        favorite.unlink()

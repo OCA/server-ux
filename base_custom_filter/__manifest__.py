@@ -9,6 +9,7 @@
     "author": "Ashish Hirpara, ForgeFlow, Odoo Community Association (OCA)",
     "data": [
         "security/ir.model.access.csv",
+        "security/ir_rule.xml",
         "views/ir_filters_views.xml",
         "views/ir_filters_group_views.xml",
     ],

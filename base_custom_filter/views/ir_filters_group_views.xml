@@ -128,6 +128,7 @@
     <record id="action_ir_filters_group" model="ir.actions.act_window">
         <field name="name">Custom Filter Groups</field>
         <field name="res_model">ir.filters.group</field>
+        <field name="group_ids" eval="[Command.link(ref('base.group_system'))]" />
         <field name="view_mode">list,form</field>
     </record>
     <menuitem
