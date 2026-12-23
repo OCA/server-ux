@@ -1,6 +1,8 @@
 # Copyright 2024 Quartile (https://www.quartile.co)
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
 
+from zoneinfo import ZoneInfo
+
 from odoo import api, fields, models, tools
 from odoo.exceptions import ValidationError
 from odoo.tools.safe_eval import safe_eval
@@ -81,7 +83,7 @@ class TemplateContentMapping(models.Model):
             "time": tools.safe_eval.time,
             "datetime": tools.safe_eval.datetime,
             "dateutil": tools.safe_eval.dateutil,
-            "timezone": tools.safe_eval.pytz.timezone,
+            "timezone": ZoneInfo,
             "context_today": lambda: fields.Date.context_today(self),
         }
 

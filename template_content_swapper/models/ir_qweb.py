@@ -21,9 +21,10 @@ class IrQWeb(models.AbstractModel):
     def _apply_mappings(self, html_str, mappings, res_id=None, match_map=None):
         """Apply mappings to HTML string, optionally filtering by record domain."""
         for m in mappings:
-            if m.domain:
-                if match_map is None or res_id not in match_map.get(m.id, set()):
-                    continue
+            if m.domain and (
+                match_map is None or res_id not in match_map.get(m.id, set())
+            ):
+                continue
             html_str = html_str.replace(m.content_from, m.content_to or "")
         return html_str
 
@@ -39,7 +40,7 @@ class IrQWeb(models.AbstractModel):
                 continue
             try:
                 dom = fields.Domain(safe_eval(m.domain, eval_ctx))
-            except Exception:
+            except (SyntaxError, TypeError, ValueError):
                 _logger.warning(
                     "Invalid domain on template.content.mapping %s: %s",
                     m.id,
@@ -105,7 +106,7 @@ class IrQWeb(models.AbstractModel):
         match_map = self._get_match_map(domain_mappings)
         try:
             root = html.fromstring(result_str)
-        except Exception:
+        except (etree.ParserError, ValueError):
             _logger.warning(
                 "Failed to parse HTML for template %s, skipping domain-based mappings.",
                 template,

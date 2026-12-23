@@ -1,0 +1,5 @@
+id,name,model_id,group_id/id,operation,domain
+access_template_content_mapping_public,template_content_mapping_public,template.content.mapping,base.group_public,r,
+access_template_content_mapping_portal,template_content_mapping_portal,template.content.mapping,base.group_portal,r,
+access_template_content_mapping_user,template_content_mapping_user,template.content.mapping,base.group_user,r,
+access_template_content_mapping_system,template_content_mapping_system,template.content.mapping,base.group_system,crud,
