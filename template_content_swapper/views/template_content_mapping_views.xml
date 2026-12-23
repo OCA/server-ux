@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding='UTF-8' ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <odoo>
     <record id="view_template_content_mapping_tree" model="ir.ui.view">
         <field name="name">template.content.mapping.list</field>
