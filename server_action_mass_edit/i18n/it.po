@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 10.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2017-02-22 00:55+0000\n"
-"PO-Revision-Date: 2025-02-06 11:06+0000\n"
+"PO-Revision-Date: 2026-12-26 17:21+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: Italian (https://www.transifex.com/oca/teams/23907/it/)\n"
 "Language: it\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.6.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: server_action_mass_edit
 #: model_terms:ir.ui.view,arch_db:server_action_mass_edit.view_server_action_form
@@ -115,6 +115,8 @@ msgid ""
 "Field '%(field)s': cannot set both a custom domain and 'Apply Domain' at the "
 "same time."
 msgstr ""
+"Campo '%(field)s': non è possibile impostare contemporaneamente un dominio "
+"personalizzato e 'Applica dominio'."
 
 #. module: server_action_mass_edit
 #: model_terms:ir.ui.view,arch_db:server_action_mass_edit.view_server_action_form
@@ -124,7 +126,7 @@ msgstr "Campi"
 #. module: server_action_mass_edit
 #: model:ir.model.fields,help:server_action_mass_edit.field_ir_actions_server_mass_edit_line__field_relation
 msgid "For relationship fields, the technical name of the target model"
-msgstr ""
+msgstr "Per campi relazione, il nome tecnico del modello obiettivo"
 
 #. module: server_action_mass_edit
 #: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_actions_server__id
@@ -220,11 +222,13 @@ msgid ""
 "Optional domain to filter the selectable values for this relational field in "
 "the mass edit wizard."
 msgstr ""
+"Dominio opzionale per filtrare i valori selezionabili per questo campo "
+"relazionale nella procedura guidata di modifica in massa."
 
 #. module: server_action_mass_edit
 #: model:ir.model.fields,field_description:server_action_mass_edit.field_ir_actions_server_mass_edit_line__field_relation
 msgid "Related Model"
-msgstr ""
+msgstr "Modello correlato"
 
 #. module: server_action_mass_edit
 #: model:ir.model.fields,field_description:server_action_mass_edit.field_mass_editing_wizard__remaining_item_qty
@@ -293,6 +297,19 @@ msgid ""
 "- 'Multi Actions': define an action that triggers several other server "
 "actions\n"
 msgstr ""
+"Tipi si azioni server. Sono disponibili i seguenti valori:\n"
+"- 'Aggiorna record': aggiorna il valore di un record\n"
+"- 'Crea attività': crea una attività (Discussione)\n"
+"- 'Invia e.mail': inserisce un messaggio, una nota o invia una e-mail "
+"(Discussione)\n"
+"- 'Invia SMS': invia SMS, ne tiene traccia nei documenti (SMS)\n"
+"- 'Aggiungi/rimuovi chi segue': aggiunge o rimuove chi segue un record "
+"(Discussione)\n"
+"- 'Crea record': crea un nuovo record con valori nuovi\n"
+"- 'Esegui codice': un blocco di codice Python che verrà eseguito\n"
+"- 'Invia notifica webhook': invia una richiesta POST ad un sistema esterno, "
+"conosciuto come un webhook\n"
+"- 'Azioni multiple': definisce una azione che esegue diverse altre azioni\n"
 
 #. module: server_action_mass_edit
 #: model:ir.model,name:server_action_mass_edit.model_ir_ui_view
