@@ -4,7 +4,7 @@
 {
     "name": "Base Warn Option",
     "summary": "Add Options to Warn Messages",
-    "version": "19.0.1.0.0",
+    "version": "20.0.1.0.0",
     "development_status": "Alpha",
     "category": "Tools",
     "website": "https://github.com/OCA/server-ux",
@@ -15,7 +15,7 @@
     "installable": True,
     "depends": ["base", "base_setup"],
     "data": [
-        "security/ir.model.access.csv",
+        "security/ir.access.csv",
         "views/warn_option_views.xml",
         "views/res_config_settings_views.xml",
     ],
